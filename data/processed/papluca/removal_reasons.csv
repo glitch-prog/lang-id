@@ -1,0 +1,9 @@
+removal_reason,train,valid,test
+retained,68900,8851,9148
+missing_text,0,0,0
+empty_text,0,0,0
+no_letters,1,0,0
+too_long,66,10,8
+label_conflict,11,0,0
+duplicate_key,1022,1123,829
+near_group_other_split,0,16,15

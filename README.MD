@@ -1,8 +1,31 @@
-# Dependences
+# lang-id
 
+Определение языка и тональности коротких текстов. Текущий papluca используется для первого языкового эксперимента; тональность будет исследоваться отдельно на UMSAB.
+
+## Установка
+
+```bash
+pip3 install -r requirements.txt
 ```
-pip3 install seaborn
-pip3 install matplotlib
-pip3 install pandas
-pip3 install numpy
+
+Версия Python текущего эксперимента сохранена в `data/processed/papluca/passport.json`.
+
+## Данные и EDA
+
+Исходные CSV: `data/train.csv`, `data/valid.csv`, `data/test.csv`. Рабочий ноутбук: [notebooks/01_eda.ipynb](notebooks/01_eda.ipynb). Порядок работ и текущее состояние — [docs/03_eda_checklist.md](docs/03_eda_checklist.md).
+
+Подготовка из корня проекта:
+
+```bash
+python3 -u -m src.preparation --batch-size 250
+```
+
+Команда сохраняет исходные CSV и создаёт `data/processed/papluca/`: очищенные части, журнал решений по строкам, полный граф найденных близких повторов, баланс, пересечения и паспорт с параметрами, версиями и контрольными суммами. Поиск выполняется по всем уникальным ключам с порогом косинусного сходства 0,90 и может занять несколько минут.
+
+Сохраняются исходные части с приоритетом `train → valid → test`. Вход модели обрабатывается только через `strip()`; NFC, нормализация внутренних пробелов и `casefold()` используются для диагностического ключа. Общие функции находятся в `src/features.py`. Метки тональности в текущих CSV отсутствуют.
+
+Проверки подготовки:
+
+```bash
+python3 -m unittest discover -s tests -v
 ```
