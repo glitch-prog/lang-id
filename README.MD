@@ -12,7 +12,7 @@ pip3 install -r requirements.txt
 
 ## Данные и EDA
 
-Исходные CSV: `data/train.csv`, `data/valid.csv`, `data/test.csv`. Рабочий ноутбук: [notebooks/01_eda.ipynb](notebooks/01_eda.ipynb). Порядок работ и текущее состояние — [docs/03_eda_checklist.md](docs/03_eda_checklist.md).
+Исходные CSV: `data/train.csv`, `data/valid.csv`, `data/test.csv`. Рабочий ноутбук: [notebooks/01_eda.ipynb](notebooks/01_eda.ipynb). Порядок работ и текущее состояние — [docs/03_eda_checklist.md](docs/03_eda_checklist.md). Итоговый паспорт EDA — [docs/05_papluca_eda_summary.md](docs/05_papluca_eda_summary.md).
 
 Подготовка из корня проекта:
 
@@ -29,3 +29,11 @@ python3 -u -m src.preparation --batch-size 250
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+Полный повторный запуск EDA с новым ядром IPython в отдельном Python-процессе:
+
+```bash
+python3 scripts/run_eda.py
+```
+
+Запуск не требует локальных сетевых портов или работающего Jupyter-сервера. Ноутбук сохраняется только после успешного выполнения всех ячеек; при ошибке прежние выводы не перезаписываются. Отчёт выполнения с контрольной суммой ноутбука — `notebooks/01_eda_run.json`. Существующие исходные и подготовленные данные проверяются на неизменность.
