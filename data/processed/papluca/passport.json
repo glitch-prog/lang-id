@@ -1,0 +1,67 @@
+{
+  "dataset": "papluca local CSV snapshot",
+  "source_sha256": {
+    "train": "f180d78a1f0e758fd33bb1bae37f62eebc538d78ece2affb3d05a967850ba474",
+    "valid": "e0de8be0ab02445906efdbdc30bfc30534a6a224a78c21cea4b35e3bb7f5645b",
+    "test": "cb7dfe272142815573b735b5d555d42d28d0d648187020f2d2eb3eebd772e759"
+  },
+  "random_state": 42,
+  "split_policy": "keep original splits; train > valid > test; no random resplit",
+  "normalization": "Python str.strip only; text_key is diagnostic NFC + whitespace + casefold",
+  "max_length": 1000,
+  "threshold": 0.9,
+  "diagnostic_vectorizer": {
+    "analyzer": "char",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "lowercase": false,
+    "norm": "l2",
+    "dtype": "float32",
+    "fit_split": "train unique raw keys"
+  },
+  "audit": {
+    "unique_keys": 87019,
+    "query_keys": 87019,
+    "near_edges": 271,
+    "components": 86895,
+    "zero_vectors": 2,
+    "batch_size": 250,
+    "exhaustive": true
+  },
+  "versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "suspected_mojibake_train_indices": [
+    26424,
+    31872,
+    43941,
+    45540,
+    54300
+  ],
+  "unconfirmed_noise_policy": "Retain suspected mojibake and low-information texts unless a hard rule applies; no guessed repairs",
+  "limitations": [
+    "Threshold 0.90 can miss paraphrases",
+    "Zero vectors cannot reveal near matches",
+    "Source and language effects are confounded",
+    "Raw test was audited for integrity only; no model tuning"
+  ],
+  "policy_version": "papluca-preparation-v1",
+  "artifact_sha256": {
+    "language_balance.csv": "b06bc1c970536fa96f047f155a9ffc08ec36ad99ba4dc2cd39af6ab2f5122d49",
+    "near_edges.csv": "9c0a94c11c1fa1761703f62f9610343488a3c9b74a7725380695b1bee7b42add",
+    "overlaps.csv": "25a2a6cbfc35301529b489a5b6bda4d98482ad81403cba27e023fdb19e6c4f2a",
+    "reason_flags.csv": "3cadf119505e0c75083f9f4e5e17599db12193f4a123805d970f0c17a9b5a0e3",
+    "removal_reasons.csv": "fdc41cd0278b01ce7e7468700317667e0d050d5227371644c8549d1711e9fa8d",
+    "row_audit.csv": "6b5bace4c00ebec2f9e03ae584840674e2f8f30e1d0dc8bbfe16286977ff711b",
+    "sizes.csv": "86b6ccd10461bdc934b35283f65f611fccb98373895e79572a501d7d477b5dc6",
+    "test.csv": "6ad40371dd958c5fece52867a111d4f9e50b5299e1893d8cfa18b2db814f867c",
+    "train.csv": "4fe0821b58dc72aa12e544aa854cc5e2c5801c6ce8b9fd348e1638ec18c636aa",
+    "valid.csv": "0f88f8abd9d25d9a03efa4d0963a6d464805bd063c0935e64b847fe13067726d"
+  }
+}
