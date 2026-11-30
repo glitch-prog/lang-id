@@ -1,0 +1,115 @@
+{
+  "experiment": "papluca_language_identification_first_pass",
+  "created_at_utc": "2026-11-30T12:32:47.263333+00:00",
+  "random_state": 42,
+  "data_dir": "D:\\БГУИР\\ПИС\\lang-id\\data\\processed\\papluca",
+  "train_sha256": "4fe0821b58dc72aa12e544aa854cc5e2c5801c6ce8b9fd348e1638ec18c636aa",
+  "valid_sha256": "0f88f8abd9d25d9a03efa4d0963a6d464805bd063c0935e64b847fe13067726d",
+  "train_rows": 68900,
+  "valid_rows": 8851,
+  "labels": [
+    "ar",
+    "bg",
+    "de",
+    "el",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "it",
+    "ja",
+    "nl",
+    "pl",
+    "pt",
+    "ru",
+    "sw",
+    "th",
+    "tr",
+    "ur",
+    "vi",
+    "zh"
+  ],
+  "majority_label": "ja",
+  "alphabet_rule": {
+    "description": "dominant Unicode script and distinctive alphabet characters; unresolved Latin text falls back to the train majority label",
+    "valid_coverage": 0.594622076601514
+  },
+  "model_configs": [
+    {
+      "model": "tfidf_char_wb_1_4_lr",
+      "analyzer": "char_wb",
+      "ngram_range": [
+        1,
+        4
+      ],
+      "lowercase": false,
+      "norm": "l2",
+      "dtype": "float32",
+      "classifier": "LogisticRegression",
+      "C": 1.0,
+      "max_iter": 1000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "vocabulary_size": 1015078,
+      "fit_seconds": 265.8416237998754,
+      "valid_predict_seconds": 2.881018500076607
+    },
+    {
+      "model": "tfidf_char_wb_2_5_lr",
+      "analyzer": "char_wb",
+      "ngram_range": [
+        2,
+        5
+      ],
+      "lowercase": false,
+      "norm": "l2",
+      "dtype": "float32",
+      "classifier": "LogisticRegression",
+      "C": 1.0,
+      "max_iter": 1000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "vocabulary_size": 1796512,
+      "fit_seconds": 472.7767736001406,
+      "valid_predict_seconds": 2.826201800024137
+    },
+    {
+      "model": "tfidf_char_wb_3_5_lr",
+      "analyzer": "char_wb",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "lowercase": false,
+      "norm": "l2",
+      "dtype": "float32",
+      "classifier": "LogisticRegression",
+      "C": 1.0,
+      "max_iter": 1000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "vocabulary_size": 1693726,
+      "fit_seconds": 370.5776247999165,
+      "valid_predict_seconds": 2.4363935999572277
+    }
+  ],
+  "prepared_data_versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "experiment_environment": {
+    "python": "3.12.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "narwhals": "2.29.0",
+    "cloudpickle": "3.1.3"
+  },
+  "test_split_loaded": false
+}
