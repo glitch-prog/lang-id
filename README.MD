@@ -12,7 +12,7 @@ pip3 install -r requirements.txt
 
 ## Данные и EDA
 
-Исходные CSV: `data/train.csv`, `data/valid.csv`, `data/test.csv`. Рабочий ноутбук: [notebooks/01_eda.ipynb](notebooks/01_eda.ipynb). Порядок работ и текущее состояние — [docs/03_eda_checklist.md](docs/03_eda_checklist.md). Итоговый паспорт EDA — [docs/05_papluca_eda_summary.md](docs/05_papluca_eda_summary.md).
+Исходные CSV: `data/train.csv`, `data/valid.csv`, `data/test.csv`. Рабочий ноутбук: [notebooks/01_eda.ipynb](notebooks/01_eda.ipynb). Порядок работ и состояние EDA — [docs/03_eda_checklist.md](docs/03_eda_checklist.md); итоговый паспорт — [docs/05_papluca_eda_summary.md](docs/05_papluca_eda_summary.md). Первый эксперимент определения языка завершён; результаты — [docs/07_papluca_language_experiment.md](docs/07_papluca_language_experiment.md). Краткий журнал действий ведётся в [docs/work_log.md](docs/work_log.md).
 
 Подготовка из корня проекта:
 
@@ -29,6 +29,14 @@ python3 -u -m src.preparation --batch-size 250
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+Первый эксперимент языковой идентификации на подготовленных train/valid:
+
+```bash
+python3 -m src.train
+```
+
+Сравниваются baseline частого класса, правила по алфавиту и три диапазона символьных TF-IDF n-грамм. Test не загружается; отчёты сохраняются в `reports/papluca_language_experiment/`.
 
 Полный повторный запуск EDA с новым ядром IPython в отдельном Python-процессе:
 
