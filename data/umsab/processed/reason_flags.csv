@@ -1,0 +1,8 @@
+,train,valid,test
+missing_text,0,0,0
+empty_text,0,0,0
+no_letters,6,1,4
+too_long,1,0,0
+exact_label_conflict,0,1,1
+duplicate_exact,0,0,2
+group_other_split,0,1,7

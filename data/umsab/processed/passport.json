@@ -1,0 +1,125 @@
+{
+  "dataset": "cardiffnlp/tweet_sentiment_multilingual",
+  "revision": "14b13edfbc4046892f6011d114c29c0f83170589",
+  "policy_version": "umsab-preparation-v1",
+  "created_at_utc": "2026-12-01T13:23:11.041443+00:00",
+  "raw_manifest_sha256": "bd153035e516a3c08a1cd488f2703aaa54f9caba2356e9ff6387f96b7cf1717b",
+  "source_sha256": {
+    "README.md": "17b9d22264fa7340410f1687b6564f6cedbe8b7d88d3e4ba869154a444ae7f83",
+    "data/arabic/test.jsonl": "01f8313cd0dc0cfc1861ecb4dd980291fd716111099809c03dc90dc39d0069a0",
+    "data/arabic/train.jsonl": "cb7ab607bc982c148bbcf966f2ecbe58c795c0d64ea787212ffe5dbdf8b06b71",
+    "data/arabic/validation.jsonl": "418e270eb5e96a20f4a0ea559663147bca084ab7852ba121d8375ebd0354687f",
+    "data/english/test.jsonl": "cc0aecebfa381614cc14dfe13684f94558e4a28446a52c3acc2eb674694f7785",
+    "data/english/train.jsonl": "96596c722cb8074ca0c8df1243a248fe265c49c1aa50ba79c14b24dd23303111",
+    "data/english/validation.jsonl": "dbb766902afc20d3d8cb7655a9c293484ec7ff9244811e4a4598b97f8a2522b7",
+    "data/french/test.jsonl": "f9a053c514b0599c567ceb84493b6f9387e9c65ac2870dd5e324c346d963a918",
+    "data/french/train.jsonl": "21282750ba58ccda3ff4c8c670879b585d97081375d2cee2fdfcce53ae608270",
+    "data/french/validation.jsonl": "fc81468da96c19da4a1aea39ac681e5202bfe2fe8fb2a5d0fe586df5c2d7431d",
+    "data/german/test.jsonl": "9b1514c244f85cfd2fe79ffb204908fffe30ac3132e43262be49c07e80dbc298",
+    "data/german/train.jsonl": "56e69e898569d42511acfa1f5016fb8007bc9ffb1fbfa87530f19ccaef079f31",
+    "data/german/validation.jsonl": "08d79cbacc152219f57ce22ee42f118ef9ab5b1ebe0544144a7ed04d3498c003",
+    "data/hindi/test.jsonl": "af4cfc1078e4b5cda6880831f09aa1bfbf41785b2433a364a20a8bac0a6f4cc1",
+    "data/hindi/train.jsonl": "8f5e65240b92f2f5bab49c31d6f32c633bbce054f3db60082e704e8fe6b322d8",
+    "data/hindi/validation.jsonl": "7bce67a7e593240086e82975c4fefe28cef8235260ab5fb98432b6b5b25dba9f",
+    "data/italian/test.jsonl": "a09cd1840ec79493a0b35db87770c89262e85a91c51501cb536dfa14d59af2cb",
+    "data/italian/train.jsonl": "87e780efdbbb3cea03a8fa18b4893d69238b5790c5b09e862ec8ecb5601c235b",
+    "data/italian/validation.jsonl": "50a1f9990806fa157036376c29fe4a2fd3af046e24247774c00a5f350d0dad04",
+    "data/portuguese/test.jsonl": "274fa27f495b42485698b49775bfa07226dc6acc8795bc350ad367234905fee8",
+    "data/portuguese/train.jsonl": "95262fd2bf0e30657cf990ed9141aca8d9c0b0b18cdd35ef84b0488e2de9de09",
+    "data/portuguese/validation.jsonl": "906d1bd07d39e7bed4d5d22697986652c8a1b778a9107f1e62a31f81d7ade9ac",
+    "data/spanish/test.jsonl": "6cd7b62449ee93aa27c4bc9c8c4bbede4a6ce59e371e1b8abe7792cb1c8f5293",
+    "data/spanish/train.jsonl": "46495c835f5ca2e23f58f602283d8bed0a380d1c247a5a033fe5b8647de82a27",
+    "data/spanish/validation.jsonl": "4fdfe3a351205acd41f5ed227977ec55f84a175d1d508f29efa72cdb04660b52",
+    "tweet_sentiment_multilingual.py": "9a6a51711d2568b03d432a8ddc03dfe980009c94d547abf83810f99914cab476"
+  },
+  "versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "random_state": 42,
+  "source_label_mapping": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive"
+  },
+  "source_label_encoding": "JSON integer or canonical decimal string; source_label stores the validated integer ID; original JSONL unchanged",
+  "source_split_mapping": {
+    "train": "train",
+    "validation": "valid",
+    "test": "test"
+  },
+  "languages": {
+    "ar": "arabic",
+    "de": "german",
+    "en": "english",
+    "es": "spanish",
+    "fr": "french",
+    "hi": "hindi",
+    "it": "italian",
+    "pt": "portuguese"
+  },
+  "license": {
+    "dataset_card": "https://huggingface.co/datasets/cardiffnlp/tweet_sentiment_multilingual/blob/14b13edfbc4046892f6011d114c29c0f83170589/README.md",
+    "card_statement": "CC BY 3.0; Twitter Terms of Service and API Terms also apply",
+    "upstream": "https://github.com/cardiffnlp/xlm-t#license",
+    "note": "Upstream requires checking the individual source datasets and Twitter regulations. Repository code licensing does not replace dataset terms; no automatic redistribution."
+  },
+  "source_rows": 24264,
+  "prepared_rows": 24240,
+  "sizes": {
+    "train": {
+      "before": 14712,
+      "after": 14705,
+      "removed": 7
+    },
+    "valid": {
+      "before": 2592,
+      "after": 2589,
+      "removed": 3
+    },
+    "test": {
+      "before": 6960,
+      "after": 6946,
+      "removed": 14
+    }
+  },
+  "input_normalization": "str.strip only; case, emoji, punctuation, negations preserved",
+  "validity": "1..1000 Python characters and at least one Unicode letter",
+  "split_policy": "Official splits; train > valid > test. No row moves. No independent task split.",
+  "conflicts": "Exclude all EXACT stripped-text groups with conflicting language OR sentiment; normalized/template conflicts remain candidates, no guessed relabeling.",
+  "deduplication": "Deduplicate exact stripped text only; keep non-identical variants within their owning split.",
+  "grouping": "Connected components of normalized NFC/whitespace/casefold keys and copied-tweet templates. Templates mask URLs/mentions and leading RT attribution only, preserve other literal content/case, require >=20 literal alphabetic characters. Threshold: identical token tuples. Use groups only for split isolation, not semantic merging or deduplication.",
+  "audit": {
+    "rows_checked": 24264,
+    "groups": 24250,
+    "retained_groups": 24237,
+    "all_source_rows_checked": true,
+    "method": "exhaustive key/template grouping; no fuzzy similarity search"
+  },
+  "limitations": [
+    "No claim of finding paraphrases or all near duplicates; changed literal words/punctuation can be missed.",
+    "Normalized/template matches are candidates; split isolation can remove distinct posts conservatively.",
+    "URL masking cannot assess linked content; source/annotation effects are confounded with language.",
+    "Emoji presence is heuristic; mixed language and uncertain annotations need manual train review.",
+    "Source terms apply to individual datasets; prepared data are not automatically published.",
+    "Test audit is limited to integrity, coverage, fixed admissibility rules and leakage; no model tuning."
+  ],
+  "artifact_sha256": {
+    "balance_after.csv": "850f0afe6dcfdd0a9e494f1b2a18dfb6ab43bd496c7ea5a43586efc9549e7923",
+    "balance_before.csv": "e9ec109242a0f334ec00ab3fdbc3f2ea3a0c39d8a82c0965f7a228ad560bc0b0",
+    "duplicates_after.csv": "e75b7e9f0959e00d359b453be5b009d58dc2e2930216b2da2bdcae15bb06c703",
+    "duplicates_before.csv": "82c785b115db310440fab11f30286367bf015ec415a92ac3182c9f15df99d188",
+    "overlaps.csv": "07b5a9cab4da65c8101cb3e65f7be2bc58f14725460a7698fa99afd21c4a885f",
+    "reason_flags.csv": "ad0827389527200508b3952b43a83958a3e85e4a72e0e6afc5d44334d03be2dd",
+    "removal_reasons.csv": "3719fc9fde6d92dbf15f95a16c49fc7e5544a44c10881ba65b2ff3dba1efbeca",
+    "row_audit.csv": "ddeff592aab95e1819b535a20036e42fce10abc872b87defb36752ac5ed64449",
+    "sizes.csv": "c3bb0f74e6edcd14a7920ccae4ad899a976b8aa139e1c976e691a38831fdafa8",
+    "test.csv": "b0f6b66bc8c8df2c43c8cb47dfc47e7254401b4b1f319c5ee84a4b061156742f",
+    "train.csv": "6c2ca921c502bfe0a901d0b3eef61c32f0e5bd892b531d187c7a5e3081006b9f",
+    "valid.csv": "ada58e487fb76edc25f995480934bd41f19d92633f442aebaf199d341510af9f"
+  }
+}

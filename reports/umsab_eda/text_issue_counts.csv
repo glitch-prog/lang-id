@@ -1,0 +1,13 @@
+,train,valid,test
+missing_text,0,0,0
+empty_text,0,0,0
+no_letters,6,1,4
+too_long,1,0,0
+short_text,382,80,163
+url,35,5,39
+mention,5429,941,2550
+hashtag,5228,927,2848
+retweet,1059,175,108
+repeated_punctuation,1982,337,802
+replacement_character,3,0,1
+emoji_heuristic,726,142,557

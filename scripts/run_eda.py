@@ -82,11 +82,11 @@ def run(notebook_path):
     code_cells = [cell for cell in notebook["cells"] if cell["cell_type"] == "code"]
     for cell in code_cells:
         compile("".join(cell["source"]), cell.get("id", "notebook-cell"), "exec")
-    inputs = list((PROJECT_ROOT / "data").glob("*.csv"))
-    inputs += list((PROJECT_ROOT / "data/processed/papluca").glob("*.csv"))
-    passport = PROJECT_ROOT / "data/processed/papluca/passport.json"
-    if passport.exists():
-        inputs.append(passport)
+    # Protect every existing dataset artifact, including UMSAB JSONL and its
+    # manifests. Newly generated outputs are allowed; existing files must stay
+    # unchanged. Do not silently drop a source removed during execution.
+    inputs = [path for path in (PROJECT_ROOT / "data").rglob("*")
+              if path.is_file() and path.suffix in {".csv", ".jsonl", ".json", ".md", ".py"}]
     hashes = {str(path.relative_to(PROJECT_ROOT)): sha256(path) for path in inputs}
     started = datetime.now(timezone.utc).isoformat()
     start = time.monotonic()
