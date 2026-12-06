@@ -1,0 +1,35 @@
+{
+  "revision": "14b13edfbc4046892f6011d114c29c0f83170589",
+  "raw_manifest_sha256": "bd153035e516a3c08a1cd488f2703aaa54f9caba2356e9ff6387f96b7cf1717b",
+  "prepared_passport_sha256": "ab3aadf330c373286159578760d8a1c71dc1de97870e453b02cba5ee08f0230d",
+  "versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "review_candidate_count": 139,
+  "review_notes_remaining": 139,
+  "report_sha256": {
+    "balance_change.csv": "8174779150d53a6c49a9daeccd94bcd816c7c63c33a6cb787ab92c297b66afed",
+    "conflict_groups.csv": "8488b58ce0a4f5b678d147187297e32ffaa3685ab80c41a7eec5f1fa2f9db47e",
+    "input_contract_impact.csv": "c1cea1e41edad767a72b0e62164a4b7ef8ec96cc273f8bf8b19ff71106fc5b1d",
+    "language_sentiment_counts.csv": "e9ec109242a0f334ec00ab3fdbc3f2ea3a0c39d8a82c0965f7a228ad560bc0b0",
+    "language_sentiment_percent.csv": "9e1d8648494260f0016e718c34566fbfa53572201da33e1616e9a5726b4952e1",
+    "prepared_short_text_coverage.csv": "8dab7bc700767a0044c86a1a4d42998202102ff3ee0860b0ddcb9fb33db92b07",
+    "prepared_summary.csv": "6a4473f110d0f80d2b7cb15008279d7747e0967ef6c3ea0e39f87912e08fbb59",
+    "raw_length_summary.csv": "2787f9e45af7d540627d51d826fb3015e06bdd3f4eec30a3ae630a869175a0fc",
+    "source_coverage.csv": "547f39f1bb418de937a40104aeaf8d4c78aa53302b716a160b60f73196ac7f48",
+    "source_size_differences.csv": "bcdcf04a777376a01527077280fb37730c0c36f98e1662873f0d9069eed45bfe",
+    "source_sizes.csv": "f28452021ec1f93177c488964d72b2f1edf409d4056532057af5c69533966d12",
+    "summary.md": "0d2391cf38745f9883f80de395948b811bd23bc56af706f98e7f23ad4c8e6472",
+    "text_issue_counts.csv": "2490d9f8c3f194f16da7b9dcb1de984b4cae736d4d0a27c66fa24c3ebbf716e3",
+    "train_class_counts.png": "2114b888285e6543cd2006118726216c5c9b1a6a95a6ae2254caa8f3bd3db470",
+    "train_language_sentiment.png": "a90286d0a832f10a9b041473e7c19392dc6ddf44444e0af61c6c9719f2537b04",
+    "train_lengths.png": "836f6eb9db4d20b9600cc557b57a555ca19df6d68db18d9f35d1393b00a032ba",
+    "train_review_candidates.csv": "9acc3c05a7fde439fc5d9879233873a47263585d3557d854940905e82a7dec36",
+    "train_review_notes.csv": "9ee396142c711d1d735da05a3d17830b31f59263d38e087335c57ce21e1aa782"
+  }
+}

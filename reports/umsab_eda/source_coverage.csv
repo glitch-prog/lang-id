@@ -1,0 +1,4 @@
+split,present_combinations,expected_combinations,min_rows_per_combination,max_rows_per_combination,max_min_ratio
+train,24,24,613,613,1.0
+valid,24,24,108,108,1.0
+test,24,24,290,290,1.0

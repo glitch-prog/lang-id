@@ -1,0 +1,140 @@
+source_id,language,sentiment,text
+ar:train:0,ar,negative,RT @user: @user @user   وصلنا لاقتصاد اسوء من سوريا والعراق ومن غير حربانجاز ده ولا مش انجاز يا متعلمين يا بتوع المدا…
+ar:train:2,ar,positive,@user على فكره شركة محترمه حداعطوني كيبل كهديه  ويوم قتله انه شحنه بيكلفني اكثر من قيمته قال دش امازون واختار اي شي قيمته ٣٠ دولار
+ar:train:3,ar,negative,RT @user: المتعه افضل من الزواج لهتك اعراض عامة #الشيعهعبث باسم الاسلام  http
+ar:train:6,ar,negative,RT @user: يحرقون حلب ثم يبكون اليمن .. #أحقر_الناس
+ar:train:8,ar,positive,@user راح يشلخونكم الساحر ميسي والمجنون سواريز ونيمار11ي ططططححححااااالللبب🐸🐸🐸🐸🐸🐸وبتشوف👈🐸🐸🐸🐸😂😂😂
+ar:train:9,ar,negative,"#القرموطي لـ""#المملكة"":حذاري من محاولة الحديث عن #مصر وموقفكم في مصلحة لـ #إسرائيل#السعودية… http"
+ar:train:14,ar,positive,RT @user: الزمالك هيلعب يوم ١٥-١٠ ودى هتبقي الذكرى الاولي لوقفه رمضان التانيه ع الكورة 😂 http
+ar:train:15,ar,negative,@user @user @user @user @user هههه الطائي قلب علينا وصار كومدياااني...يقطع شرك روح وتحمم وادخل الاسلام من جديد
+ar:train:24,ar,negative,#اردوغان وعصابتة توعدوا وهددوا بأن عدم تسليم #غولن سيلقي امريكا ثبورا ...!!! كدااااب ياخيشة هلفوت😂😂😂
+ar:train:30,ar,negative,نقول للرئيس التركي ... #اردوغان_الزم_حدودك#العبادي_يمثل_العراق....
+ar:train:40,ar,neutral,@user بوكيمون
+ar:train:203,ar,positive,@user فيدرر عمك
+ar:train:221,ar,positive,حركات بيونسيه http
+ar:train:303,ar,negative,ﺇﺫﺍ ﻧﻄﻖ ﺍﻟﺰﻋﻴﻢ ﻓﻼ ﺗﺠﺒﻪُ               ﻓﺨﻴﺮٌ ﻣﻦ ﺇﺟﺎﺑﺘﻪ ﺍﻟﻌﺴﻴﺮﻱﻭﻻﺗﺮﻛﻦ ﻋﻠﻰ ﺇﻳﺮﺍﻥ ﻳﻮﻣﺎً    ﻭﻻﺗﻮﻧﻲ ﺑﻠﻴﺮ ﺃﻭ ﺟﻮﻥ ﻛﻴﺮﻱﺃﺭﻯ ﺍﻟﻤﺨﻠﻮﻉ ﻓﻲ ﺍﻟﺘﻠﻔﺎﺯ ﻳﻬﺬ
+ar:train:304,ar,neutral,مكالمة افتراضية من دونالد ترامب لناخبة ...وحوار بينهما في احد برامج التوك شو http
+ar:train:305,ar,positive,http #Pamplona http باراك أوباما يشجع إبنتيه على الإلتحاق بالجيش http
+ar:train:393,ar,negative,RT @user: شاهد | #أردوغان للعبادي: أنت لست من مستواي ولا من قيمتي.. الزم حدودك! http
+ar:train:394,ar,neutral,(رب السماوات والأرض وما بينهما الرحمن لا يملكون منه خطابا) [النبإ:37] #ريال_مدريد
+ar:train:395,ar,positive,تحديث جديد لـOpera Max على منصة أندرويد يوفر تحسينات للخصوصية http #البحرين #الكويت #السعودية #الإمارات #قطر #عمان #الم…
+ar:train:1110,ar,negative,RT @user: ١- توقع السيد نصرالله ان أرد عليه في نهاية خطابه الا انه رد على نفسه بنفسه. وكلامه ينطبق حرفيا على ما تقوم به ايران في سوري…
+ar:train:1111,ar,neutral,RT @user: مباشرة على فرانس24 المناظرة الثانية للانتخابات الرئاسية الأمريكية  بين دونالد #ترامب وهيلاري #كلينتون الثالثة من صباح الاث…
+ar:train:1112,ar,positive,تطبيق للتحكم في الإشعارات على أجهزة #أندرويدhttp http
+ar:train:1179,ar,negative,RT @user: سولا پرس:عن محاربة الله في #إيران.#التطرف_الديني #الارهاب #حقوق_الانسان #الشرق_الاوسط http http
+ar:train:1180,ar,neutral,#بوابة_الوفدشاهد.. #بيونسيه تنهى أحدى أكبر جولتها فى #نيو_جيرسىhttp http
+ar:train:1181,ar,positive,فيدرر روديك ويمبلي ٢٠٠٩ #افضل_مباراة_تنس_شاهدتها
+ar:train:1827,ar,negative,RT @user: كل قطرة دم برقابكميا…أحرار الشاميا…جند الأقصىيا…ثوار #سوريالم تعد ثورتكم ثورةبل مقاومة مُحتلإنكم أمام إحتلال روسي…إي…
+ar:train:1828,ar,neutral,RT @user: تحميل كتاب باراك أوباما احلام من ابي لكاتبه باراك أوباما ن هذا الرابطhttp http
+ar:train:1829,ar,positive,خلال المناظرة الرئاسية.. #ميلانيا_ترامب تتألق بتصميم باهظٍ من #غوتشيhttp #مشاهير http
+de:train:303,de,negative,Verstoßen...
+de:train:304,de,neutral,Mit dem Texte schreiben Geld verdienen| Geld verdienen mit Blogs und der Webseite http | #geld #verdienen #backlinks
+de:train:305,de,positive,Ach und: Gratulation nach Münster. Have Fun in der nächsten Runde.
+de:train:393,de,negative,@user ehrlich gesagt find ich sehen die headset träger noch alberner aus *g*
+de:train:394,de,neutral,Was macht denn so @user heute Abend?
+de:train:395,de,positive,http #viagra sehr billig kaufen
+de:train:702,de,negative,shit Sas unicode SIX weil sich already reply macht Suche nach am habe oft meist brb Wien schon THIS SORCERY? Kann :3 meine Software via Sie�
+de:train:1110,de,negative,@user vielleicht können Sie Schäuble mal mit seinen Griechenland-Aussagen vom 7.10.12 in #berlindirekt konfrontieren? @user
+de:train:1111,de,neutral,Sitzt oder steht grad jemand neben jakob glaser ? # dringend
+de:train:1112,de,positive,"Dafür ist #FranzFerdinand 's Right Thoughts, Right Words, Right Action herrlich retro (und kein bisschen lahm) :))))"
+de:train:1141,de,neutral,Bezahle weniger f�r #2 #TB #Samsung #Barracuda #festplatte Beste Preise ansehen http #fb
+de:train:1179,de,negative,Vorsicht Horror pur...:( http http
+de:train:1180,de,neutral,Aktien Frankfurt Eröffnung: Dax leicht im Minus http ARIVA #Börse
+de:train:1181,de,positive,@user /detailnazi Abgesehen davon: WUNDERHÜBSCH *A*
+de:train:1402,de,neutral,Ignorieren Sie nicht die reizvollen Angebote f�r� #ipod #festplatte Bewertungen Ansehen http #fb
+de:train:1827,de,negative,@user Nicht cool :c
+de:train:1828,de,neutral,Lost Planet 3: Die Auswirkungen extremer Kälte auf den menschlichen Körper http
+de:train:1829,de,positive,@user @user Diese Gewalt an diese armen Geräte nehmen auch immer mehr zu...sowas..;D
+en:train:274,en,neutral,Lazy Sunday Ray Allen Is Lamar Odom really going to the D League ?http://t.co/w6juHFgR 
+en:train:303,en,negative,"Amazon Prime fucks me off so much, like you get really into something and then after like the 3rd season you have to pay. FUCK OFF. "
+en:train:304,en,neutral,"""Cubs Video: Kris Bryant 4-for-4 with 17th HR, Kyle Schwarber also goes deep in 15-8 loss vs. Tigers; Jon Lester 7... "
+en:train:305,en,positive,"@user Yep, it should be pretty good. Did you see our interview with Morgen about Crossfire Hurricane? "
+en:train:393,en,negative,"""Celebrity Big Brother starts tomorrow. I won't be watching, what a load of shit, the majority of them won't even be celebs. #shit #TV"" "
+en:train:394,en,neutral,@user how about you &amp; I go see Janet Jackson in Dallas for her Unbreakable tour Jan. 24? 
+en:train:395,en,positive,@user @user Don't feel obliged to discuss #Dexter tonight. Living it large in Brighton so please use direct messages.... 
+en:train:1110,en,negative,"""The \""""Sneak peek\"""" of The Hunger Games last night on the VMA's was ridiculous! I am soo mad I watched E4w4FL"" "
+en:train:1111,en,neutral,@user the same way Joel Skinner held Kenny Lofton at 3rd in 07. #Destiny 
+en:train:1112,en,positive,This literally may be one of the best week's in a long time on a Big Brother season. #BB17 
+en:train:1179,en,negative,"""Man,I want to go fuxs with the homies @user @user @user tonite for MNF @ the #Horn but I can't:("" "
+en:train:1180,en,neutral,You\u2019re going to breath the same air as Song Joongki tomorrow @user grrrr 
+en:train:1181,en,positive,Last friday was a blast. I really missed mamox coz shes the only one who understands me when it comes to kpop. (we even sang 2pm's go crazy) 
+en:train:1342,en,neutral,#DailyDouble reminder! Liam's on a Friday night double @ 11/4. Get it here &gt;&gt;&gt;http://t.co/puba8PjJbn 
+en:train:1827,en,negative,Gregg Williams may never find a job in the NFL again if he\u2019s allowed back. Snitchin will make your situation worse! 
+en:train:1828,en,neutral,Peter did you miss this? #TREND Runako Morton 
+en:train:1829,en,positive,Cubs win! Walk off home run in the 10th by the blue eyed killa Kris Bryant! 
+es:train:303,es,negative,@user ni tu como soportas el calor sevillano hija mía
+es:train:304,es,neutral,El viernes dejo de ver a muchas personas por un buen tiempo y ah la
+es:train:305,es,positive,"Buen partido a todos @user , suerte en la final de losers y a ver si nos volvemos a ver en la gran final. Saludo a esos casters"
+es:train:393,es,negative,@user Jajaja Y al séptimo día descansó (?) Que mal mae Lo siento
+es:train:394,es,neutral,"@user los palitos no son bonitos, los puntos sí #sutileza"
+es:train:395,es,positive,Cada vez que veo a esa muchacha está más guapa
+es:train:1110,es,negative,@user estar un poco poseída nada más
+es:train:1111,es,neutral,@user Sería un puntazo que te dieran los domingos de descanso o que trabajases de mañana y así tener la tarde libre para verlo
+es:train:1112,es,positive,@user Que linda y grande que está Holly
+es:train:1179,es,negative,"@user ingrato, solo porque usted sí"
+es:train:1180,es,neutral,Sólo piensa q diste todo... y duermes tranquila
+es:train:1181,es,positive,Que bueno que le gustara @user @user
+es:train:1827,es,negative,Último día Isla Bonita y mis amigas están tristes por eso las extrañaré
+es:train:1828,es,neutral,@user cuenten conmigo Todo por Zabdi
+es:train:1829,es,positive,Caminar un rato siempre es bueno #gamers #paseo #disfrutalavida @ Miraflores
+fr:train:303,fr,negative,"L’exportation de l’énergie éolienne, une source de profits boudée par Hydro-Québec | Points de vue http"
+fr:train:304,fr,neutral,Nouvelle loi sur la rénovation énergétique : obligations en cas de travaux: La ministre de l’écologie et de l’... http
+fr:train:305,fr,positive,#ecologie Pierre Rabhi et Jean-Marie Pelt lauréats du prix Livre et droits de l'homme http
+fr:train:393,fr,negative,Ecologistes et communistes sans merci à La Rochelle ::  http
+fr:train:394,fr,neutral,Rapport sur les trajectoires du DNTE par @user et @user pour @user dispo http http
+fr:train:395,fr,positive,[#LoiRoyal] Article 23 adopté ! Il permet une meilleure intégration des énergies renouvelables dans les marchés de l’électricité #DirectAN
+fr:train:1110,fr,negative,Canada:C'est sans surprise que le Canada va de nouveau faillir sa cible d'abaisser ces émissions de gaz à effet... http
+fr:train:1111,fr,neutral,Le livre numérique dans les bibliothèques publiques (Aldus) | @user via @user http
+fr:train:1112,fr,positive,Interxion passe au 100 % renouvelable: Data center. L’entreprise couvre l’intégralité de la consommation élect... http
+fr:train:1179,fr,negative,Forages à Cacouna : la Cour rejette la requête des groupes environnementalistes - http #Environnement #Energie #Québec
+fr:train:1180,fr,neutral,Réchauffement climatique : le point culminant de la #Suède sur le point de passer  en deuxième position  http #Sciences
+fr:train:1181,fr,positive,Hello @user Merci du RT pour RT Fontaine-Daniel : une si belle histoire - http  #utopie #ecologie #social #histoire
+fr:train:1827,fr,negative,Les océans s'acidifient à la vitesse grand V: «une catastrophe en cours» | Charles Côté | Pollution | @user http
+fr:train:1828,fr,neutral,#business Business Forum sur le développement durable : Pas de ... - Le Defi Media Group http
+fr:train:1829,fr,positive,Technip lance un investissement majeur dans son usine normande http #ecologie
+hi:train:0,hi,negative,@srbachchan #shamitabh #piddly #shamitabhtrailerlaunch .... piddly si baatien...!! yeah!!! http://t.co/r3r1bqklqe
+hi:train:303,hi,negative,"bhai mein toh bhool gaya tha supw ki class ,  tumko yeh sub kaise yaad rahti hain bachpan ki yaadein @someUSER bin"
+hi:train:304,hi,neutral,score is 1 - 1 . now . BTW the kid never forgot the riding lessons . He still proudly claims to have learnt riding on a new CBZ .. 13 yrs ago . 
+hi:train:305,hi,positive,"sir rahul gandhi, you're lucky that you're not in the it industry, gives you a chance to take leaves at will! #rahulonleave"
+hi:train:393,hi,negative,q jhoot bol raha bhai
+hi:train:394,hi,neutral,hjaaray ji kya btaaygy ki wo desh k hit m h ya wo bhi poltics m aana chahatey h
+hi:train:395,hi,positive,Baith gye hum 
+hi:train:1110,hi,negative,kya chutiyapa kr rha h be admin .  .  .  .  .  .  . 
+hi:train:1111,hi,neutral,"anonymous' wikileaks like project tyler to launch in december: a hacker ,  who claims to be a member of the hackin .  .  .  http/URL"
+hi:train:1112,hi,positive,Ab salesar ja re hain 
+hi:train:1179,hi,negative,"ye feku in 4 issues ka bhi kuch nhi karne wala hai ,  lagta hai apne speech kanhi se likha ke lata hai aur rharukh khan se acting seekhke aata hai fekne ke liye"
+hi:train:1180,hi,neutral,Kyun be 
+hi:train:1181,hi,positive,instead of banning beef fully allow them to be sold in separate rooms in supermarkets similar to the manner pork is sold in uae. #beefban
+hi:train:1827,hi,negative,bechari mummy india pakistan ke match me bhi pakode tal rahi hai sabke lie .  .  . :(
+hi:train:1828,hi,neutral,Or pooja 
+hi:train:1829,hi,positive,Akdam kick ke jesa
+it:train:303,it,negative,"@user solo pane e acqua per Zeta no ti prego, non voglio averlo sulla coscienza magro per com'è già adesso!"
+it:train:304,it,neutral,Che fare con le politiche sociali? Una proposta al governo #Monti http
+it:train:305,it,positive,@user non ci crederai ma l'ho trovato e mo me lo vedo subitooooooooooooo caspita so contento #nausicaadellavalledelvento
+it:train:393,it,negative,Basta #Grillo Il4è morta una ragazza che aveva capito che la sua laurea era inutile.Lucia s’è gettata dal balcone della sua casa a Catanzaro
+it:train:394,it,neutral,La Moringa aiuta l’Africa grazie alle sue proprietàScopriamo le proprietà in numeri della Moringa e il suo... http
+it:train:395,it,positive,"E bravo Mario Monti, vediamo domani cosa si leggerà nel dettaglio. Vediamo se mi accontenti! Se sei equo, l'ICI te la pago volentieri!"
+it:train:1110,it,negative,[News] Mario Monti a capo del Governo tecnico? Come avere un marziano a Roma http
+it:train:1111,it,neutral,Stato del #debito etica della colpa. governo #monti http
+it:train:1112,it,positive,Siamo a 50 #followers grazie a tutti
+it:train:1179,it,negative,Domani #Piazzapulita: SALVATORI DELLA PATRIA Il governo Monti stanga i ceti deboli Quando toccherà a quelli che non vengono mai toccati?#La7
+it:train:1180,it,neutral,"@user .. senatore Monti si doti di una rampa di lancio, lei è distante anni luce dai problemi della \""povera\"" gente !"
+it:train:1181,it,positive,I laureati italiani danno piena fiducia a Mario Monti http via @user in #edicolafree #giovani #politica #attualità
+it:train:1827,it,negative,@user Ho appena ascoltato l'intervento di questa militante. Non ho parole è l'unica cosa che viene da dire anche a me.
+it:train:1828,it,neutral,Padelli ci starebbe bene nella difesa dell'#Inter
+it:train:1829,it,positive,irene invece è così simpatica
+pt:train:303,pt,negative,"Olha, quero assistir o meu #MasterChefBR em paz! Nada de cortes profundos e sangrentos! Tenham cuidado."
+pt:train:304,pt,neutral,"@user amo azaléias, depois da 6a tentativa de cultiva-las em vão...desisti #EDeCasa"
+pt:train:305,pt,positive,Eu amo qnd os chefs tombam a Miriam.. pq aí ela desce do Olimpo.. hahahahaha #MasterChefBR
+pt:train:393,pt,negative,"Com certeza quem acha que tudo é racismo, é porque nunca foi vítima ou nunca chegou a ver esse ato acontecer tão perto! #Encontro"
+pt:train:394,pt,neutral,@user foi tanto trabalho que só agora vi seu discurso emocionante sobre o Brasil no #MasterChefBR da semana passada. Brasil❤Paola
+pt:train:395,pt,positive,#MaisVocê @user casa comigo???
+pt:train:1110,pt,negative,Seria @user o sansão do #MasterChefBR ? Cortou o cabelo e foi eliminado 😐
+pt:train:1111,pt,neutral,Nem sei quem eu quero que saia pois a única pessoa que eu não gosto é o Leonardo e ele tá no mezanino! #MasterChefBR
+pt:train:1112,pt,positive,#VideoShowAoVivo melhor programa da tarde!!
+pt:train:1179,pt,negative,meu deus a maiara não deixa a maraisa falar #ConversaComBial
+pt:train:1180,pt,neutral,Consolidados - GLOBO (16/05):  #BDSP 11.0 #BomDiaBrasil 11.4 #MaisVocê 8.3 #BemEstar 7.2 #Encontro 8.3 #SP1 12.8 #GloboEsporte 11.7
+pt:train:1181,pt,positive,Vendo a @user no #EDeCasa orgulho da Bianca
+pt:train:1827,pt,negative,abdiquei do #MasterChefBR às terças por causa do kickboxing quarta de manhã. só vou acompanhar o programa no youtube agora :(
+pt:train:1828,pt,neutral,toda a certeza do mundo de que serei a próxima velhinha de 100 anos e que não casou #Encontro
+pt:train:1829,pt,positive,"Eu não seu por que vocês não gostam do Leonardo, acho ele sensacional. Humor ácido 😂 #MasterChefBR"
