@@ -1,0 +1,13 @@
+task,model,source_id,language,true_label,predicted_label,text_length,correct
+sentiment,word_char_C3,ar:validation:0,ar,negative,positive,134,False
+sentiment,word_char_C3,ar:validation:1,ar,neutral,positive,38,False
+sentiment,word_char_C3,ar:validation:10,ar,neutral,positive,74,False
+sentiment,word_char_C3,ar:validation:100,ar,neutral,negative,128,False
+sentiment,word_char_C3,ar:validation:102,ar,negative,neutral,59,False
+sentiment,word_char_C3,ar:validation:110,ar,positive,neutral,87,False
+sentiment,word_char_C3,ar:validation:112,ar,neutral,negative,108,False
+sentiment,word_char_C3,ar:validation:114,ar,negative,neutral,51,False
+sentiment,word_char_C3,ar:validation:122,ar,positive,neutral,129,False
+sentiment,word_char_C3,ar:validation:146,ar,positive,negative,77,False
+sentiment,word_char_C3,ar:validation:149,ar,positive,negative,114,False
+sentiment,word_char_C3,ar:validation:180,ar,negative,positive,122,False
