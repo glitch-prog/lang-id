@@ -11,10 +11,11 @@
     "matplotlib": "3.11.2"
   },
   "review_candidate_count": 139,
-  "review_notes_remaining": 139,
+  "review_notes_remaining": 0,
   "report_sha256": {
     "balance_change.csv": "8174779150d53a6c49a9daeccd94bcd816c7c63c33a6cb787ab92c297b66afed",
     "conflict_groups.csv": "8488b58ce0a4f5b678d147187297e32ffaa3685ab80c41a7eec5f1fa2f9db47e",
+    "eda_review.json": "8dccbd8561d14706ae73c8483d1eeda48d845a91f473c89df84733e187e71ebc",
     "input_contract_impact.csv": "c1cea1e41edad767a72b0e62164a4b7ef8ec96cc273f8bf8b19ff71106fc5b1d",
     "language_sentiment_counts.csv": "e9ec109242a0f334ec00ab3fdbc3f2ea3a0c39d8a82c0965f7a228ad560bc0b0",
     "language_sentiment_percent.csv": "9e1d8648494260f0016e718c34566fbfa53572201da33e1616e9a5726b4952e1",
@@ -24,12 +25,13 @@
     "source_coverage.csv": "547f39f1bb418de937a40104aeaf8d4c78aa53302b716a160b60f73196ac7f48",
     "source_size_differences.csv": "bcdcf04a777376a01527077280fb37730c0c36f98e1662873f0d9069eed45bfe",
     "source_sizes.csv": "f28452021ec1f93177c488964d72b2f1edf409d4056532057af5c69533966d12",
-    "summary.md": "0d2391cf38745f9883f80de395948b811bd23bc56af706f98e7f23ad4c8e6472",
+    "source_terms_review.csv": "95d1fdc34bf5dee5071be09fdf236bcc23ea771d0f3f2b49c88a1b58fa47bd83",
+    "summary.md": "b834724bd8a85faea9b829b2349617da8d4dc69dd06b2e0dd57a21bc7da03d1b",
     "text_issue_counts.csv": "2490d9f8c3f194f16da7b9dcb1de984b4cae736d4d0a27c66fa24c3ebbf716e3",
     "train_class_counts.png": "2114b888285e6543cd2006118726216c5c9b1a6a95a6ae2254caa8f3bd3db470",
     "train_language_sentiment.png": "a90286d0a832f10a9b041473e7c19392dc6ddf44444e0af61c6c9719f2537b04",
     "train_lengths.png": "836f6eb9db4d20b9600cc557b57a555ca19df6d68db18d9f35d1393b00a032ba",
     "train_review_candidates.csv": "9acc3c05a7fde439fc5d9879233873a47263585d3557d854940905e82a7dec36",
-    "train_review_notes.csv": "9ee396142c711d1d735da05a3d17830b31f59263d38e087335c57ce21e1aa782"
+    "train_review_notes.csv": "6d2dfb8273f41cd5fd1d8a3d09e8fb999e88526950b075c9db35be94c6edd2f1"
   }
 }
