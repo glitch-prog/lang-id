@@ -1,0 +1,27 @@
+{
+  "reviewed_on": "2026-12-09",
+  "reviewer": "Codex AI assistant",
+  "review_method": "Individual reading of every selected train text; observations written by the assistant, not a human expert audit or relabeling",
+  "candidate_count": 139,
+  "notes_nonempty": 139,
+  "human_expert_verified": false,
+  "selection": "Existing seeded 5-per-language-sentiment sample plus diagnostic examples; not a prevalence estimate",
+  "dataset": "cardiffnlp/tweet_sentiment_multilingual",
+  "revision": "14b13edfbc4046892f6011d114c29c0f83170589",
+  "prepared_passport": "data/umsab/processed/passport.json",
+  "prepared_passport_sha256": "ab3aadf330c373286159578760d8a1c71dc1de97870e453b02cba5ee08f0230d",
+  "raw_manifest_sha256": "bd153035e516a3c08a1cd488f2703aaa54f9caba2356e9ff6387f96b7cf1717b",
+  "reviewed_splits": [
+    "train"
+  ],
+  "gold_labels_changed": false,
+  "source_terms_status": "partial; missing terms and redistribution clearance remain open",
+  "language_suitability": "Exploratory source-configuration labels; English and romanized Hindi occur in hi; true-language routing requires independent validation",
+  "sentiment_suitability": "Suitable for an initial educational benchmark with original labels; ambiguous cases and source confounding remain",
+  "artifacts_sha256": {
+    "reports/umsab_eda/train_review_candidates.csv": "9acc3c05a7fde439fc5d9879233873a47263585d3557d854940905e82a7dec36",
+    "reports/umsab_eda/train_review_notes.csv": "6d2dfb8273f41cd5fd1d8a3d09e8fb999e88526950b075c9db35be94c6edd2f1",
+    "reports/umsab_eda/source_terms_review.csv": "95d1fdc34bf5dee5071be09fdf236bcc23ea771d0f3f2b49c88a1b58fa47bd83",
+    "docs/09_umsab_content_review.md": "84fb0e4b5e1d70bdfa8384b8dc0355abd5ed997132df5e167355a45de413d12e"
+  }
+}

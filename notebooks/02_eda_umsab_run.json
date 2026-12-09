@@ -1,6 +1,6 @@
 {
-  "completed_at_utc": "2026-12-01T13:25:46.734792+00:00",
-  "duration_seconds": 7.98,
+  "completed_at_utc": "2026-12-09T07:59:42.484024+00:00",
+  "duration_seconds": 5.51,
   "errors": 0,
   "executed_cells": 17,
   "existing_data_artifacts_unchanged": true,
@@ -63,8 +63,8 @@
   },
   "kernel_mode": "ipykernel.inprocess in a fresh Python process",
   "notebook": "notebooks/02_eda_umsab.ipynb",
-  "notebook_sha256": "cd4e69da9a5849ee12c67f04bda4f99749858a1111814f07f8f9988d7d0fd264",
+  "notebook_sha256": "6d966442f8bc3892e2a5b20c485689396bf06f3707c5875cd4e9646810f3d334",
   "python": "3.15.2",
-  "started_at_utc": "2026-12-01T13:25:38.753485+00:00",
+  "started_at_utc": "2026-12-09T07:59:36.972048+00:00",
   "status": "success"
 }
