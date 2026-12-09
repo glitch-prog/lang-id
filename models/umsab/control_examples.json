@@ -1,0 +1,320 @@
+[
+  {
+    "text": "I really enjoyed this wonderful day!",
+    "expected": {
+      "lang": "en",
+      "confidence": 0.5141201615333557,
+      "top3": [
+        {
+          "lang": "en",
+          "probability": 0.5141201615333557
+        },
+        {
+          "lang": "hi",
+          "probability": 0.33405131101608276
+        },
+        {
+          "lang": "de",
+          "probability": 0.04037560522556305
+        }
+      ],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.9338036775588989
+    }
+  },
+  {
+    "text": "This service is terrible and does not work.",
+    "expected": {
+      "lang": "en",
+      "confidence": 0.45073339343070984,
+      "top3": [
+        {
+          "lang": "en",
+          "probability": 0.45073339343070984
+        },
+        {
+          "lang": "hi",
+          "probability": 0.25148963928222656
+        },
+        {
+          "lang": "fr",
+          "probability": 0.08235223591327667
+        }
+      ],
+      "sentiment": "negative",
+      "sentiment_confidence": 0.6274079084396362
+    }
+  },
+  {
+    "text": "Heute ist ein schöner Tag.",
+    "expected": {
+      "lang": "de",
+      "confidence": 0.9224342703819275,
+      "top3": [
+        {
+          "lang": "de",
+          "probability": 0.9224342703819275
+        },
+        {
+          "lang": "hi",
+          "probability": 0.025127019733190536
+        },
+        {
+          "lang": "en",
+          "probability": 0.015511536970734596
+        }
+      ],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.6176669597625732
+    }
+  },
+  {
+    "text": "Je suis très heureux de vous voir.",
+    "expected": {
+      "lang": "fr",
+      "confidence": 0.5402852892875671,
+      "top3": [
+        {
+          "lang": "fr",
+          "probability": 0.5402852892875671
+        },
+        {
+          "lang": "hi",
+          "probability": 0.1076054573059082
+        },
+        {
+          "lang": "de",
+          "probability": 0.08921165019273758
+        }
+      ],
+      "sentiment": "negative",
+      "sentiment_confidence": 0.45648401975631714
+    }
+  },
+  {
+    "text": "Este servicio es terrible y no funciona.",
+    "expected": {
+      "lang": "es",
+      "confidence": 0.6690699458122253,
+      "top3": [
+        {
+          "lang": "es",
+          "probability": 0.6690699458122253
+        },
+        {
+          "lang": "it",
+          "probability": 0.0769222229719162
+        },
+        {
+          "lang": "hi",
+          "probability": 0.0631197839975357
+        }
+      ],
+      "sentiment": "negative",
+      "sentiment_confidence": 0.5667834281921387
+    }
+  },
+  {
+    "text": "Sono molto felice di vederti!",
+    "expected": {
+      "lang": "it",
+      "confidence": 0.5824036598205566,
+      "top3": [
+        {
+          "lang": "it",
+          "probability": 0.5824036598205566
+        },
+        {
+          "lang": "es",
+          "probability": 0.10506122559309006
+        },
+        {
+          "lang": "hi",
+          "probability": 0.08474516868591309
+        }
+      ],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.8912437558174133
+    }
+  },
+  {
+    "text": "Eu gostei muito deste dia!",
+    "expected": {
+      "lang": "pt",
+      "confidence": 0.4426089823246002,
+      "top3": [
+        {
+          "lang": "pt",
+          "probability": 0.4426089823246002
+        },
+        {
+          "lang": "de",
+          "probability": 0.12678278982639313
+        },
+        {
+          "lang": "hi",
+          "probability": 0.10949008911848068
+        }
+      ],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.6046010851860046
+    }
+  },
+  {
+    "text": "أحب هذا اليوم الجميل!",
+    "expected": {
+      "lang": "ar",
+      "confidence": 0.8376033306121826,
+      "top3": [
+        {
+          "lang": "ar",
+          "probability": 0.8376033306121826
+        },
+        {
+          "lang": "hi",
+          "probability": 0.05114935711026192
+        },
+        {
+          "lang": "de",
+          "probability": 0.030358871445059776
+        }
+      ],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.6471506953239441
+    }
+  },
+  {
+    "text": "Aaj ka din bahut accha hai.",
+    "expected": {
+      "lang": "hi",
+      "confidence": 0.9223496913909912,
+      "top3": [
+        {
+          "lang": "hi",
+          "probability": 0.9223496913909912
+        },
+        {
+          "lang": "de",
+          "probability": 0.023534566164016724
+        },
+        {
+          "lang": "it",
+          "probability": 0.013447197154164314
+        }
+      ],
+      "sentiment": "negative",
+      "sentiment_confidence": 0.5332580804824829
+    }
+  },
+  {
+    "text": "आज मौसम अच्छा है।",
+    "expected": {
+      "lang": "hi",
+      "confidence": 0.2878374457359314,
+      "top3": [
+        {
+          "lang": "hi",
+          "probability": 0.2878374457359314
+        },
+        {
+          "lang": "de",
+          "probability": 0.21312282979488373
+        },
+        {
+          "lang": "ar",
+          "probability": 0.1270005851984024
+        }
+      ],
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.3996427059173584
+    }
+  },
+  {
+    "text": "  Hello @user! https://example.com 🙂  ",
+    "expected": {
+      "lang": "de",
+      "confidence": 0.3671444356441498,
+      "top3": [
+        {
+          "lang": "de",
+          "probability": 0.3671444356441498
+        },
+        {
+          "lang": "it",
+          "probability": 0.1864016354084015
+        },
+        {
+          "lang": "ar",
+          "probability": 0.10772611945867538
+        }
+      ],
+      "sentiment": "positive",
+      "sentiment_confidence": 0.5184133648872375
+    }
+  },
+  {
+    "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": {
+      "lang": "hi",
+      "confidence": 0.48522821068763733,
+      "top3": [
+        {
+          "lang": "hi",
+          "probability": 0.48522821068763733
+        },
+        {
+          "lang": "de",
+          "probability": 0.14804895222187042
+        },
+        {
+          "lang": "pt",
+          "probability": 0.12067274004220963
+        }
+      ],
+      "sentiment": "neutral",
+      "sentiment_confidence": 0.6015676259994507
+    }
+  },
+  {
+    "text": "",
+    "expected_error": {
+      "code": "empty_text",
+      "message": "Text must not be empty"
+    }
+  },
+  {
+    "text": "   ",
+    "expected_error": {
+      "code": "empty_text",
+      "message": "Text must not be empty"
+    }
+  },
+  {
+    "text": "12345",
+    "expected_error": {
+      "code": "no_letters",
+      "message": "Text must contain at least one letter"
+    }
+  },
+  {
+    "text": "🙂🙂",
+    "expected_error": {
+      "code": "no_letters",
+      "message": "Text must contain at least one letter"
+    }
+  },
+  {
+    "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected_error": {
+      "code": "text_too_long",
+      "message": "Text must contain at most 1000 characters"
+    }
+  },
+  {
+    "text": null,
+    "expected_error": {
+      "code": "invalid_type",
+      "message": "Text must be a Unicode string"
+    }
+  }
+]

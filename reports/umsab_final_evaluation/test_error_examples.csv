@@ -1,0 +1,16 @@
+task,model,source_id,language,true_label,predicted_label,text_length,correct,confidence
+language,char_wb_2_5,it:test:468,it,it,hi,137,False,0.2939537465572357
+language,char_wb_2_5,es:test:157,es,es,de,64,False,0.25335565209388733
+language,char_wb_2_5,hi:test:691,hi,hi,it,4,False,0.2096765786409378
+language,char_wb_2_5,es:test:91,es,es,pt,79,False,0.21244916319847107
+language,char_wb_2_5,en:test:12,en,en,pt,111,False,0.24591799080371857
+sentiment,word_char_C3,ar:test:101,ar,positive,neutral,51,False,0.42771127820014954
+sentiment,word_char_C3,ar:test:103,ar,neutral,positive,55,False,0.48183032870292664
+sentiment,word_char_C3,en:test:100,en,neutral,negative,116,False,0.46417900919914246
+sentiment,word_char_C3,pt:test:10,pt,neutral,negative,138,False,0.4672812521457672
+sentiment,word_char_C3,it:test:105,it,negative,neutral,95,False,0.47760480642318726
+sentiment,word_char_C3,hi:test:1,hi,neutral,positive,24,False,0.6501359343528748
+sentiment,word_char_C3,fr:test:102,fr,negative,neutral,80,False,0.5296751260757446
+sentiment,word_char_C3,fr:test:104,fr,positive,negative,120,False,0.6399945616722107
+sentiment,word_char_C3,de:test:1,de,neutral,negative,49,False,0.7231049537658691
+sentiment,word_char_C3,pt:test:100,pt,neutral,positive,40,False,0.43726709485054016

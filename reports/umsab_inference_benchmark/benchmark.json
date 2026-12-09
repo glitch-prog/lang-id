@@ -1,0 +1,100 @@
+{
+  "created_at_utc": "2026-12-09T13:07:59.594842+00:00",
+  "model_id": "umsab-527ed0da483fedb3",
+  "model_manifest_sha256": "f85bf240c27c02529fbe333eb07336fb3487098fc23b860b9ab6ff1828ca71e4",
+  "valid_sha256": "ada58e487fb76edc25f995480934bd41f19d92633f442aebaf199d341510af9f",
+  "test_split_loaded": false,
+  "sampling": "one anchor per nonempty length bin, remaining random_state=42; cycle only if requests exceed selected rows",
+  "unique_texts": 1000,
+  "warmup_requests": 100,
+  "model_load_ms": 751.7562090006322,
+  "measured": "validate, preprocess, both predict_proba, top3 and response; loaded warm models; no network/API/JSON encoding",
+  "latency": {
+    "requests": 1000,
+    "mean_ms": 1.018528872,
+    "p50_ms": 1.01425,
+    "p95_ms": 1.2226503,
+    "max_ms": 2.027959
+  },
+  "by_length": [
+    {
+      "length_bin": "1-19",
+      "requests": 31,
+      "mean_ms": 0.8380913870967744,
+      "p50_ms": 0.819375,
+      "p95_ms": 0.956646,
+      "max_ms": 1.132542
+    },
+    {
+      "length_bin": "100-199",
+      "requests": 394,
+      "mean_ms": 1.111928390862944,
+      "p50_ms": 1.093604,
+      "p95_ms": 1.2820438499999998,
+      "max_ms": 1.475917
+    },
+    {
+      "length_bin": "20-49",
+      "requests": 174,
+      "mean_ms": 0.8908575287356322,
+      "p50_ms": 0.8768125,
+      "p95_ms": 1.00759825,
+      "max_ms": 2.027959
+    },
+    {
+      "length_bin": "200-1000",
+      "requests": 1,
+      "mean_ms": 1.170125,
+      "p50_ms": 1.170125,
+      "p95_ms": 1.170125,
+      "max_ms": 1.170125
+    },
+    {
+      "length_bin": "50-99",
+      "requests": 400,
+      "mean_ms": 0.995672295,
+      "p50_ms": 0.984417,
+      "p95_ms": 1.1424214499999998,
+      "max_ms": 1.611917
+    }
+  ],
+  "models_total_bytes": 8491202,
+  "criteria": {
+    "p95_less_than_ms": 50.0,
+    "model_bytes_less_than": 100000000
+  },
+  "nfr_02_pass": true,
+  "nfr_03_pass": true,
+  "hardware": {
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "arm",
+    "cpu_brand": null,
+    "logical_cpus": 11,
+    "memory_bytes": null
+  },
+  "runtime_versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "native_thread_limit": 1,
+  "native_pools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "filepath": "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/sklearn/.dylibs/libomp.dylib",
+      "version": null
+    }
+  ],
+  "implementation_sha256": "afcb6bf4b8deedf0b4007a168f0005620f929d012a3fa99a099a0c149ec5a6fc",
+  "artifact_sha256": {
+    "requests.csv": "42186b19d4b5835c36635b43b5aad320bec12a4697efcba3863866235957af96",
+    "latency_by_length.csv": "2d6dc8c2832414d6e85253ed8db4acc1a9c587dff499f0775cc2a91694b71f48"
+  }
+}

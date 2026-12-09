@@ -1,0 +1,13 @@
+task,model,slice,rows,averaging_labels,present_true_labels,language_count,macro_f1_present_true_labels,accuracy,macro_f1,weighted_f1
+language,majority_baseline,all,6946,ar|de|en|es|fr|hi|it|pt,ar|de|en|es|fr|hi|it|pt,8,0.027827533265097237,0.12525194356464153,0.027827533265097237,0.027883621008505152
+language,majority_baseline,lt20,158,ar|de|en|es|fr|hi|it|pt,ar|de|en|es|fr|hi|it|pt,8,0.007668711656441718,0.03164556962025317,0.007668711656441718,0.0019414459889725867
+language,majority_baseline,ge20,6788,ar|de|en|es|fr|hi|it|pt,ar|de|en|es|fr|hi|it|pt,8,0.02825689272180844,0.12743076016499705,0.02825689272180844,0.02880637855552658
+language,char_wb_2_5,all,6946,ar|de|en|es|fr|hi|it|pt,ar|de|en|es|fr|hi|it|pt,8,0.9701953180198829,0.9704866109991362,0.9701953180198829,0.9701959839564124
+language,char_wb_2_5,lt20,158,ar|de|en|es|fr|hi|it|pt,ar|de|en|es|fr|hi|it|pt,8,0.6676188435811373,0.9177215189873418,0.6676188435811373,0.9090634888063469
+language,char_wb_2_5,ge20,6788,ar|de|en|es|fr|hi|it|pt,ar|de|en|es|fr|hi|it|pt,8,0.9707308247874882,0.971714790807307,0.9707308247874882,0.9714351832501352
+sentiment,majority_baseline,all,6946,negative|neutral|positive,negative|neutral|positive,8,0.16670265601381992,0.33342931183414914,0.16670265601381992,0.16675065562683858
+sentiment,majority_baseline,lt20,158,negative|neutral|positive,negative|neutral|positive,8,0.13999999999999999,0.26582278481012656,0.13999999999999999,0.11164556962025317
+sentiment,majority_baseline,ge20,6788,negative|neutral|positive,negative|neutral|positive,8,0.16729198852350477,0.33500294637595757,0.16729198852350477,0.1681299271814009
+sentiment,word_char_C3,all,6946,negative|neutral|positive,negative|neutral|positive,8,0.5597392648502993,0.5591707457529513,0.5597392648502993,0.5597410720043062
+sentiment,word_char_C3,lt20,158,negative|neutral|positive,negative|neutral|positive,8,0.5005605247465713,0.5063291139240507,0.5005605247465713,0.5051208079527185
+sentiment,word_char_C3,ge20,6788,negative|neutral|positive,negative|neutral|positive,8,0.5609143960182232,0.5604007071302298,0.5609143960182232,0.5610188504714085
