@@ -1,0 +1,76 @@
+{
+  "created_at_utc": "2026-12-09T13:11:08.485826+00:00",
+  "model_id": "umsab-527ed0da483fedb3",
+  "model_manifest_sha256": "f85bf240c27c02529fbe333eb07336fb3487098fc23b860b9ab6ff1828ca71e4",
+  "input_origin": "Explicit synthetic strings, no corpus texts or labels",
+  "requests": 1200,
+  "warmup": 100,
+  "native_thread_limit": 1,
+  "runtime_versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "implementation_sha256": "ed417baaa46cd0ace07e779ba54fa8522db3ddc0a4436921803739087504dffe",
+  "by_length": [
+    {
+      "length": 1,
+      "requests": 200,
+      "mean_ms": 0.745272725,
+      "p50_ms": 0.7278125,
+      "p95_ms": 0.84040865,
+      "max_ms": 0.994292
+    },
+    {
+      "length": 19,
+      "requests": 200,
+      "mean_ms": 0.7639024999999999,
+      "p50_ms": 0.7516875000000001,
+      "p95_ms": 0.8337423,
+      "max_ms": 0.868417
+    },
+    {
+      "length": 50,
+      "requests": 200,
+      "mean_ms": 0.8169473149999998,
+      "p50_ms": 0.8030204999999999,
+      "p95_ms": 0.90009585,
+      "max_ms": 1.156917
+    },
+    {
+      "length": 100,
+      "requests": 200,
+      "mean_ms": 0.8786729150000001,
+      "p50_ms": 0.8623745,
+      "p95_ms": 0.9601774,
+      "max_ms": 1.149042
+    },
+    {
+      "length": 500,
+      "requests": 200,
+      "mean_ms": 1.254192945,
+      "p50_ms": 1.2372290000000001,
+      "p95_ms": 1.380475,
+      "max_ms": 1.751875
+    },
+    {
+      "length": 1000,
+      "requests": 200,
+      "mean_ms": 1.713278555,
+      "p50_ms": 1.6952085000000001,
+      "p95_ms": 1.84310415,
+      "max_ms": 2.091042
+    }
+  ],
+  "all_length_p95_below_50ms": true,
+  "quality_estimated": false,
+  "test_split_loaded": false,
+  "artifact_sha256": {
+    "inputs.json": "5ef3e99be4f300a89f90c634319153e71c6688ce1f85fe5924d6612721261bb7",
+    "requests.csv": "73cd08f44cfb88273b9205cb9dbfbf1cb8852c0cc6e705ae6b7674e78cc468b6",
+    "latency_by_length.csv": "c4375135f8a75fb3ad4d227d5caefd36e49b38887c41c6bfe8736db972e7b0af"
+  }
+}

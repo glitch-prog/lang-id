@@ -1,0 +1,13 @@
+{
+  "reviewed_at_utc": "2026-12-09T13:12:49.857540+00:00",
+  "reviewer": "Codex AI assistant",
+  "rows": 15,
+  "selection_sha256": "5e67ae2612a87763d62b3687e1b4ec3899b830c33811203c39da91813e375fca",
+  "final_report_metadata_sha256": "f670edc7e506da50a4d2723524f3d4f4898c43f331973c6f73b34a103d68eb67",
+  "notes_sha256": "6a5d88c316f3f2ad47b48807286fddc17540a072b4d9163c47fbc67fe11ffdb8",
+  "human_expert_verified": false,
+  "gold_labels_changed": false,
+  "models_changed": false,
+  "test_used_for_tuning_after_review": false,
+  "method": "Read each selected test text after frozen evaluation; observations, not relabeling or an error-prevalence estimate"
+}

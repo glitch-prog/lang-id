@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "model_id": "umsab-527ed0da483fedb3",
+  "created_at_utc": "2026-12-09T13:07:34.624704+00:00",
+  "dataset": "cardiffnlp/tweet_sentiment_multilingual",
+  "revision": "14b13edfbc4046892f6011d114c29c0f83170589",
+  "policy_version": "umsab-preparation-v1",
+  "train_rows": 14705,
+  "valid_rows": 2589,
+  "train_sha256": "6c2ca921c502bfe0a901d0b3eef61c32f0e5bd892b531d187c7a5e3081006b9f",
+  "valid_sha256": "ada58e487fb76edc25f995480934bd41f19d92633f442aebaf199d341510af9f",
+  "prepared_passport_sha256": "ab3aadf330c373286159578760d8a1c71dc1de97870e453b02cba5ee08f0230d",
+  "selection": {
+    "language": {
+      "config": {
+        "task": "language",
+        "model": "char_wb_2_5",
+        "analyzer": "char_wb",
+        "ngram_range": [
+          2,
+          5
+        ],
+        "fit_seconds": 5.331916082999896,
+        "valid_predict_seconds": 0.16981299999997646,
+        "vocabulary_size": 148690,
+        "n_iter": 51,
+        "classifier_params": {
+          "C": 1.0,
+          "solver": "lbfgs",
+          "max_iter": 1000,
+          "random_state": 42
+        },
+        "vectorizer_params": {
+          "lowercase": false,
+          "min_df": 2,
+          "max_features": 300000,
+          "norm": "l2",
+          "dtype": "float32",
+          "preprocessor": "src.features.normalize_text"
+        },
+        "classes": [
+          "ar",
+          "de",
+          "en",
+          "es",
+          "fr",
+          "hi",
+          "it",
+          "pt"
+        ],
+        "warnings": []
+      },
+      "validation_macro_f1": 0.9860505290329122,
+      "validation_accuracy": 0.9860950173812283
+    },
+    "sentiment": {
+      "config": {
+        "model": "word_char_C3",
+        "feature_set": "word_char",
+        "classifier": "LogisticRegression",
+        "classifier_params": {
+          "C": 3.0,
+          "solver": "lbfgs",
+          "max_iter": 1000,
+          "random_state": 42
+        },
+        "vectorizer_params": {
+          "lowercase": false,
+          "min_df": 2,
+          "max_features_per_branch": 300000,
+          "norm": "l2",
+          "dtype": "float32",
+          "preprocessor": "src.features.normalize_text"
+        },
+        "char_ngram_range": [
+          2,
+          5
+        ],
+        "word_ngram_range": [
+          1,
+          2
+        ],
+        "word_token_pattern": "(?u)\\b\\w+\\b|[^\\w\\s]",
+        "union_weights": {
+          "word": 1.0,
+          "char": 1.0
+        },
+        "union_output_normalization": "l2",
+        "C": 3.0,
+        "fit_seconds": 11.423878250000598,
+        "valid_predict_seconds": 0.38785983300022053,
+        "vocabulary_size": 186939,
+        "n_iter": 123,
+        "vocabulary_sizes": {
+          "word": 38249,
+          "char": 148690
+        },
+        "warnings": []
+      },
+      "validation_macro_f1": 0.5716861178872906,
+      "validation_accuracy": 0.5720355349555813
+    }
+  },
+  "fitted": {
+    "language": {
+      "fit_seconds": 5.640221167000163,
+      "n_iter": 51,
+      "validation_predictions_match": true
+    },
+    "sentiment": {
+      "fit_seconds": 7.318925124999623,
+      "n_iter": 123,
+      "validation_predictions_match": true
+    }
+  },
+  "majority_labels": {
+    "language": "ar",
+    "sentiment": "negative"
+  },
+  "classes": {
+    "language": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "pt"
+    ],
+    "sentiment": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "runtime_versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "implementation_sha256": {
+    "src/export_models.py": "79093b2f68ef5ee9b3f8cfb15595395d026633be9f636004177621b45f882417",
+    "src/inference.py": "eec23d82306a443971fea215465efc8a25985fd76e80ce9885c45a9fbc89b820",
+    "src/train_umsab.py": "46fa31e6e2248c3758c19cfad9c82e761d038fe4962485e53b80e2ac532244f8",
+    "src/tune_sentiment.py": "c8bd9607c82fc8418e2acfdd315ecfa858ffb6ca828c886344d33cf20137121c",
+    "src/features.py": "3faaeb429ef6669fd632f0bd263d55f54b0624901e00893dc4959a8cd43c7cd0",
+    "src/evaluate.py": "cbcab4c525215d5f7a710bda7a6d2c228dbd1e5a6c33bbda4e78954674df5211",
+    "src/umsab.py": "89f70ada3ed76dc1dc86b706026bab80ac1b28069e448cc2716893380d072cda",
+    "requirements.txt": "0e823fef53a4d9ca81391ce12350a35cd222a2bd78e93dbd7e63c7b2d85b307b"
+  },
+  "reference_reports": {
+    "first": {
+      "metadata.json": "cc99437eb4108774278baf24f2f174c69201e189e1f31e15103e6e29526f9afd",
+      "comparison.csv": "26cf0d323eae76e8338d018f34453ccf022265184cd6287c453fdb9df82869be",
+      "confusion_matrices.csv": "fcdc6fc481f412fe9cea926f41f8af6b0c11a2050773b45db5f88cd3475fd5c6",
+      "per_class_metrics.csv": "5579112566098e12de3d27eed487eb0260640b00d3e3750d0cb15fcf83d6be63",
+      "selected_configs.json": "44d783c18b7c2223048bbb6c169cef7b8d68ec3d80d8b28e277285a4153676d9",
+      "sentiment_by_language.csv": "59b3a57fcb624e01666dd4dd9c07f8884507ee7f4a486cb8bdad45d2323682f8",
+      "summary.md": "27dd2cd9d85494471c928b832c0fe00782a2934bbba5ffa89efe6c4fcf65bd5b",
+      "validation_error_examples.csv": "6ab4fc8b7cf70ef59cb52c5db65c7e49a54591f66f8584193a90035d2e49f8ba",
+      "validation_predictions.csv": "236ff5f2ce03b7a9ac406c1981b37d76969b298f2d31fe6b947f62768cfc428c",
+      "validation_slices.csv": "34e30accd61959eebfe11a4f3528abc0313db79c478eec36ec69699fd4ce41f7"
+    },
+    "selection": {
+      "metadata.json": "33504fe0cf307be137be07183221b1a6af5446c2424ee672db3c0508fefd9e8b",
+      "comparison.csv": "76358b1e65410b57618f61173b5fb0a702bbe970df043690d359dac26b09904b",
+      "comparison_vs_first.csv": "d07d7d863c04a010a90ee6dd0437cab8a480013979a9ee20a18c61f976c8f4e8",
+      "confusion_matrices.csv": "a7185c11a8fc1f3114768b6b78bb9f445c14ecedc152ed581a0a6dc68b2f63a3",
+      "language_deltas.csv": "b3f5301828f029bdff88afbc6d5bd3eea1fc10ded4c5001bb8d7aa1d7fbbc940",
+      "per_class_metrics.csv": "d89824c7d1d79d6b89692e542ce777adfeef146d4e2ae2b4d5671c1203c06cd6",
+      "selected_configs.json": "d53b37a96f93260a99a1e2deb022fe4e5be11417a9afcf01f0ea412c93a0d635",
+      "sentiment_by_language.csv": "d318fd3c166eab2b89463fa33ace0fccbcb134597096174bda8a9592f6c87a23",
+      "summary.md": "2186cb6a95f80e5ad4ff2587bf146de01946d5cc4203ef5fd7b6d19b13f2af69",
+      "validation_error_examples.csv": "225d1c288996d24602553fef9876ef402ff8b000d4d64bac001b4a7470e1f5f7",
+      "validation_predictions.csv": "d0b891bcf2fa9bea513a5c52e8facee6c2d583ca7322a4d3cca5fb8069c37287",
+      "validation_slices.csv": "dde28526c7d64caf35f2de3237911526f39cafc057cea172cd680f8f24c51304"
+    }
+  },
+  "fit_split": "train",
+  "test_split_loaded": false,
+  "acceptance_status": "Validation-selected candidates; final acceptance protocol is separate",
+  "limitations": [
+    "Language labels are source configurations, not independently verified language per post.",
+    "Selected sentiment validation macro-F1: 0.5717; consult per-language results, especially hi.",
+    "Confidence is a model estimate; probability calibration is not established.",
+    "Unsupported languages are forced into the known class set; no unknown-language detector."
+  ],
+  "model_files": {
+    "language.joblib": {
+      "sha256": "8c818a132b2f8bb1ea4e6f379ed6bff1634dd7341970f787f443ed276e782351",
+      "bytes": 5023891
+    },
+    "sentiment.joblib": {
+      "sha256": "139618bce435b7b2c3608b25a6c1f6c732fe76328e38e763194253cd6a12c07f",
+      "bytes": 3467311
+    }
+  },
+  "control_examples_sha256": "56649aa5d94e183d4cf895b6ccd7a0bd7f62012005fd38a569a3e1d91be77c16",
+  "serialization_validation_predictions_match": true,
+  "models_total_bytes": 8491202
+}

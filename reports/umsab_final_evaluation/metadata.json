@@ -1,0 +1,52 @@
+{
+  "evaluated_at_utc": "2026-12-09T13:08:28.050677+00:00",
+  "frozen_at_utc": "2026-12-09T13:07:58.183637+00:00",
+  "model_id": "umsab-527ed0da483fedb3",
+  "model_manifest_sha256": "f85bf240c27c02529fbe333eb07336fb3487098fc23b860b9ab6ff1828ca71e4",
+  "protocol_sha256": "6a8bea6f1d1b3477dca7630a3a966168b63f819456043bf726b1e9a955349a8b",
+  "dataset": "cardiffnlp/tweet_sentiment_multilingual",
+  "revision": "14b13edfbc4046892f6011d114c29c0f83170589",
+  "test_sha256": "b0f6b66bc8c8df2c43c8cb47dfc47e7254401b4b1f319c5ee84a4b061156742f",
+  "test_rows": 6946,
+  "test_split_loaded": true,
+  "runtime_versions": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "quality": {
+    "language": {
+      "metric": "macro_f1",
+      "value": 0.9701953180198829,
+      "minimum": 0.95,
+      "passed": true
+    },
+    "sentiment": {
+      "metric": "macro_f1",
+      "value": 0.5597392648502993,
+      "minimum": 0.55,
+      "passed": true
+    }
+  },
+  "quality_pass": true,
+  "hi_policy": "Known weak source-configuration slice; report separately as a limitation, no minimum floor",
+  "baseline_labels": {
+    "language": "ar",
+    "sentiment": "negative"
+  },
+  "error_review_rows": 15,
+  "models_modified": false,
+  "artifact_sha256": {
+    "summary.md": "3a9960e6ac8c8344c733f402b310389f32ceb83982c9cc4b0481dad0cc561d86",
+    "confusion_matrices.csv": "49bdd62373b860184a5a622485b47193ed1bfb9572317dfda5c906ce8655de51",
+    "test_slices.csv": "a70067365db3543311df46e4b83c227086eca544c9fae26e55cc74db11908912",
+    "test_predictions.csv": "a27cb3bd6c2efb9bd29f745d3bb81a31aac8d694f5b14e92d82b5bfc0deda0e2",
+    "per_class_metrics.csv": "0ba1572568d3c8e1c6a6bc7cb88fa3913120ff55faaa1ba6257dcbe1b0789a49",
+    "comparison.csv": "4ada61ee8e5fddb95a8249d203c40ffa99920a44222b1ce44eecae8da67dc0e0",
+    "test_error_examples.csv": "5e67ae2612a87763d62b3687e1b4ec3899b830c33811203c39da91813e375fca",
+    "sentiment_by_language.csv": "a39d9feeed6b5ca7b11b0d96237cd3482b808f37a3d15a4016d9ed458c06fdec"
+  }
+}
