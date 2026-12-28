@@ -1,0 +1,22 @@
+{
+  "step": "audit",
+  "model_id": "umsab-527ed0da483fedb3",
+  "versions": {
+    "python": "3.12.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "training_python": "3.15.2",
+  "validation_matches_per_task": 2589,
+  "artifact_sha256": {
+    "added_predictions.csv": "2e5727b1f7cb8a7e7d277d2e62d3bcb59e323db19ea80ff1400c62fd09b46108",
+    "features.csv": "aeb3e8dffd7771ffd2e8b495a9b73064785f519ad586248b64090f44cd827be9",
+    "hi_comparison.csv": "e99b40680fe7d2e12c3d3f67c59ce2e4f6aefa5138f32de4f59e91d195abcf11",
+    "hi_groups.csv": "354a3dcda34215ada59a8fd35db97bdb0a7d73ff504010f44ffa763b4c14b33a",
+    "metrics.csv": "25581ac1115e83fc75d8817365d43e2cf8212303571a9938f08f4caf350f2904",
+    "per_class.csv": "0f97c9788df7ddc5706b15e245f5cc58dffa9b4d7c6957976f494b2ab1b221d8"
+  }
+}
