@@ -1,0 +1,421 @@
+task,label,direction,branch,rank,global_rank,feature,display,coefficient
+language,ar,positive,char,1,1,ال,ال,4.546611785888672
+language,ar,positive,char,2,2, ا,␣ا,4.220339298248291
+language,ar,positive,char,3,3,ن ,ن␣,3.0559442043304443
+language,ar,positive,char,4,4,ي ,ي␣,2.8590517044067383
+language,ar,positive,char,5,5, ال,␣ال,2.8412177562713623
+language,ar,positive,char,6,6,ة ,ة␣,2.598444700241089
+language,ar,positive,char,7,7, ب,␣ب,2.5299556255340576
+language,ar,positive,char,8,8, م,␣م,2.5188205242156982
+language,ar,positive,char,9,9,ا ,ا␣,2.251126766204834
+language,ar,positive,char,10,10,ل ,ل␣,2.0529165267944336
+language,ar,positive,char,11,11, و,␣و,1.9729633331298828
+language,ar,positive,char,12,12,ون,ون,1.939015507698059
+language,ar,positive,char,13,13,ر ,ر␣,1.9238121509552002
+language,ar,positive,char,14,14,ه ,ه␣,1.7734891176223755
+language,ar,positive,char,15,15, ت,␣ت,1.7105743885040283
+language,ar,negative,char,1,1,e ,e␣,-2.079596757888794
+language,ar,negative,char,2,2,a ,a␣,-1.600046157836914
+language,ar,negative,char,3,3,o ,o␣,-1.5283738374710083
+language,ar,negative,char,4,4,s ,s␣,-1.3675211668014526
+language,ar,negative,char,5,5,n ,n␣,-1.1744765043258667
+language,ar,negative,char,6,6,en,en,-1.155398964881897
+language,ar,negative,char,7,7,t ,t␣,-1.0958704948425293
+language,ar,negative,char,8,8,i ,i␣,-1.002099871635437
+language,ar,negative,char,9,9,ch,ch,-0.9941408634185791
+language,ar,negative,char,10,10, d,␣d,-0.9938902854919434
+language,ar,negative,char,11,11,an,an,-0.9758344888687134
+language,ar,negative,char,12,12, s,␣s,-0.9708604216575623
+language,ar,negative,char,13,13, a,␣a,-0.9635561108589172
+language,ar,negative,char,14,14,in,in,-0.9535478353500366
+language,ar,negative,char,15,15,es,es,-0.9438540935516357
+language,de,positive,char,1,1,ch,ch,4.68317174911499
+language,de,positive,char,2,2,ei,ei,4.23618745803833
+language,de,positive,char,3,3,sch,sch,2.8685832023620605
+language,de,positive,char,4,4,ich,ich,2.8075342178344727
+language,de,positive,char,5,5,en ,en␣,2.7890236377716064
+language,de,positive,char,6,6,ch ,ch␣,2.4614503383636475
+language,de,positive,char,7,7,ein,ein,2.32564377784729
+language,de,positive,char,8,8,cht,cht,2.3150341510772705
+language,de,positive,char,9,9,ge,ge,2.278174877166748
+language,de,positive,char,10,10,er,er,2.187567949295044
+language,de,positive,char,11,11,en,en,2.172502040863037
+language,de,positive,char,12,12,sc,sc,2.13984751701355
+language,de,positive,char,13,13,ung,ung,1.892778754234314
+language,de,positive,char,14,14,eh,eh,1.8075711727142334
+language,de,positive,char,15,15,ht,ht,1.7811553478240967
+language,de,negative,char,1,1,a ,a␣,-3.506507396697998
+language,de,negative,char,2,2,o ,o␣,-3.2445433139801025
+language,de,negative,char,3,3,e ,e␣,-2.152182102203369
+language,de,negative,char,4,4, t,␣t,-2.1370739936828613
+language,de,negative,char,5,5,i ,i␣,-1.967559814453125
+language,de,negative,char,6,6, p,␣p,-1.9155405759811401
+language,de,negative,char,7,7, c,␣c,-1.8176387548446655
+language,de,negative,char,8,8,th,th,-1.5508248805999756
+language,de,negative,char,9,9,co,co,-1.4755150079727173
+language,de,negative,char,10,10,to,to,-1.3949724435806274
+language,de,negative,char,11,11, l,␣l,-1.3756176233291626
+language,de,negative,char,12,12, a,␣a,-1.3118538856506348
+language,de,negative,char,13,13,on,on,-1.2452152967453003
+language,de,negative,char,14,14,s ,s␣,-1.189741849899292
+language,de,negative,char,15,15,ال,ال,-1.1609984636306763
+language,en,positive,char,1,1,th,th,3.8956987857818604
+language,en,positive,char,2,2,d ,d␣,2.846764087677002
+language,en,positive,char,3,3,y ,y␣,2.7947962284088135
+language,en,positive,char,4,4, t,␣t,2.7233965396881104
+language,en,positive,char,5,5,ay,ay,2.712855577468872
+language,en,positive,char,6,6,t ,t␣,2.6843559741973877
+language,en,positive,char,7,7, th,␣th,2.4852752685546875
+language,en,positive,char,8,8, I,␣I,2.42739200592041
+language,en,positive,char,9,9,the,the,2.3550286293029785
+language,en,positive,char,10,10,the ,the␣,2.3467941284179688
+language,en,positive,char,11,11, the ,␣the␣,2.346099853515625
+language,en,positive,char,12,12, the,␣the,2.31923246383667
+language,en,positive,char,13,13,he ,he␣,2.241978406906128
+language,en,positive,char,14,14,he,he,1.9647425413131714
+language,en,positive,char,15,15, S,␣S,1.8759957551956177
+language,en,negative,char,1,1, . ,␣.␣,-3.024329662322998
+language,en,negative,char,2,2, .,␣.,-2.749173879623413
+language,en,negative,char,3,3,i ,i␣,-1.5787991285324097
+language,en,negative,char,4,4, ! ,␣!␣,-1.5612947940826416
+language,en,negative,char,5,5,a ,a␣,-1.5556083917617798
+language,en,negative,char,6,6," , ","␣,␣",-1.526397705078125
+language,en,negative,char,7,7, !,␣!,-1.5245784521102905
+language,en,negative,char,8,8," ,","␣,",-1.5052728652954102
+language,en,negative,char,9,9, ht,␣ht,-1.186028242111206
+language,en,negative,char,10,10, htt,␣htt,-1.185286521911621
+language,en,negative,char,11,11, http,␣http,-1.1851047277450562
+language,en,negative,char,12,12,http,http,-1.1800934076309204
+language,en,negative,char,13,13,ttp,ttp,-1.1800223588943481
+language,en,negative,char,14,14,htt,htt,-1.178133487701416
+language,en,negative,char,15,15,tp,tp,-1.168340802192688
+language,es,positive,char,1,1,o ,o␣,3.7034096717834473
+language,es,positive,char,2,2,ue,ue,3.256849527359009
+language,es,positive,char,3,3, e,␣e,3.1957428455352783
+language,es,positive,char,4,4,a ,a␣,3.0307703018188477
+language,es,positive,char,5,5,os ,os␣,2.876803159713745
+language,es,positive,char,6,6,s ,s␣,2.6026275157928467
+language,es,positive,char,7,7, y ,␣y␣,2.556988000869751
+language,es,positive,char,8,8, y,␣y,2.55472731590271
+language,es,positive,char,9,9,os,os,2.482043504714966
+language,es,positive,char,10,10, es,␣es,2.380164861679077
+language,es,positive,char,11,11, el ,␣el␣,2.0331268310546875
+language,es,positive,char,12,12,y ,y␣,1.888421654701233
+language,es,positive,char,13,13,es,es,1.7797720432281494
+language,es,positive,char,14,14, es ,␣es␣,1.778181552886963
+language,es,positive,char,15,15,ue ,ue␣,1.7778421640396118
+language,es,negative,char,1,1,t ,t␣,-2.0875651836395264
+language,es,negative,char,2,2, #,␣#,-1.6576430797576904
+language,es,negative,char,3,3,ss,ss,-1.4514793157577515
+language,es,negative,char,4,4,m ,m␣,-1.3957014083862305
+language,es,negative,char,5,5,i ,i␣,-1.3761767148971558
+language,es,negative,char,6,6,ai,ai,-1.320386290550232
+language,es,negative,char,7,7,he,he,-1.3023537397384644
+language,es,negative,char,8,8,tt,tt,-1.2714262008666992
+language,es,negative,char,9,9,ou,ou,-1.1685820817947388
+language,es,negative,char,10,10,th,th,-1.1337920427322388
+language,es,negative,char,11,11,ei,ei,-1.0112507343292236
+language,es,negative,char,12,12,at,at,-0.9797502160072327
+language,es,negative,char,13,13,ht,ht,-0.9753478765487671
+language,es,negative,char,14,14,: ,:␣,-0.9661916494369507
+language,es,negative,char,15,15,ch,ch,-0.9363618493080139
+language,fr,positive,char,1,1,e ,e␣,3.2909014225006104
+language,fr,positive,char,2,2,es ,es␣,2.967630386352539
+language,fr,positive,char,3,3,s ,s␣,2.607792854309082
+language,fr,positive,char,4,4,es,es,2.306666135787964
+language,fr,positive,char,5,5,éc,éc,2.163837194442749
+language,fr,positive,char,6,6, l,␣l,2.1429378986358643
+language,fr,positive,char,7,7,nt ,nt␣,2.0725555419921875
+language,fr,positive,char,8,8, d,␣d,2.018040180206299
+language,fr,positive,char,9,9,le,le,1.9228488206863403
+language,fr,positive,char,10,10,t ,t␣,1.9226902723312378
+language,fr,positive,char,11,11,ou,ou,1.900514006614685
+language,fr,positive,char,12,12,tp ,tp␣,1.8866604566574097
+language,fr,positive,char,13,13,http ,http␣,1.8829989433288574
+language,fr,positive,char,14,14,ttp ,ttp␣,1.8829989433288574
+language,fr,positive,char,15,15, http,␣http,1.8827340602874756
+language,fr,negative,char,1,1,o ,o␣,-2.901566982269287
+language,fr,negative,char,2,2,a ,a␣,-1.288110613822937
+language,fr,negative,char,3,3,y ,y␣,-1.0055508613586426
+language,fr,negative,char,4,4, t,␣t,-0.924718976020813
+language,fr,negative,char,5,5,i ,i␣,-0.9070504307746887
+language,fr,negative,char,6,6, w,␣w,-0.848635733127594
+language,fr,negative,char,7,7,m ,m␣,-0.8128888607025146
+language,fr,negative,char,8,8,to ,to␣,-0.7662692666053772
+language,fr,negative,char,9,9,he,he,-0.7615681290626526
+language,fr,negative,char,10,10,do,do,-0.7475314736366272
+language,fr,negative,char,11,11,be,be,-0.7452109456062317
+language,fr,negative,char,12,12,th,th,-0.7438263893127441
+language,fr,negative,char,13,13,h ,h␣,-0.7330008745193481
+language,fr,negative,char,14,14,no ,no␣,-0.7051481008529663
+language,fr,negative,char,15,15,d ,d␣,-0.6948349475860596
+language,hi,positive,char,1,1, . ,␣.␣,4.600408554077148
+language,hi,positive,char,2,2, .,␣.,4.574930667877197
+language,hi,positive,char,3,3, k,␣k,4.175257682800293
+language,hi,positive,char,4,4,i ,i␣,3.066477060317993
+language,hi,positive,char,5,5,aa,aa,2.783458709716797
+language,hi,positive,char,6,6,ha,ha,2.5385406017303467
+language,hi,positive,char,7,7, ! ,␣!␣,2.2230963706970215
+language,hi,positive,char,8,8, b,␣b,2.2210049629211426
+language,hi,positive,char,9,9," ,","␣,",2.133587121963501
+language,hi,positive,char,10,10,ka,ka,2.132301092147827
+language,hi,positive,char,11,11," , ","␣,␣",2.1153061389923096
+language,hi,positive,char,12,12,hi,hi,1.997634768486023
+language,hi,positive,char,13,13, !,␣!,1.9818902015686035
+language,hi,positive,char,14,14,th,th,1.9293994903564453
+language,hi,positive,char,15,15, t,␣t,1.773212194442749
+language,hi,negative,char,1,1,er,er,-2.5031683444976807
+language,hi,negative,char,2,2,ser ,ser␣,-1.9444308280944824
+language,hi,negative,char,3,3,ser,ser,-1.9401577711105347
+language,hi,negative,char,4,4,user ,user␣,-1.910352349281311
+language,hi,negative,char,5,5,@us,@us,-1.90281081199646
+language,hi,negative,char,6,6,@use,@use,-1.90281081199646
+language,hi,negative,char,7,7,@user,@user,-1.90281081199646
+language,hi,negative,char,8,8,user,user,-1.9020990133285522
+language,hi,negative,char,9,9,@u,@u,-1.8975507020950317
+language,hi,negative,char,10,10,us,us,-1.8946343660354614
+language,hi,negative,char,11,11, @us,␣@us,-1.8885729312896729
+language,hi,negative,char,12,12, @use,␣@use,-1.8885729312896729
+language,hi,negative,char,13,13, @u,␣@u,-1.8832828998565674
+language,hi,negative,char,14,14,use,use,-1.8662633895874023
+language,hi,negative,char,15,15, S,␣S,-1.8392287492752075
+language,it,positive,char,1,1,i ,i␣,4.903238773345947
+language,it,positive,char,2,2,o ,o␣,3.3487932682037354
+language,it,positive,char,3,3,a ,a␣,2.4456703662872314
+language,it,positive,char,4,4,ti ,ti␣,2.364804267883301
+language,it,positive,char,5,5,che ,che␣,2.0760340690612793
+language,it,positive,char,6,6,io,io,1.9865764379501343
+language,it,positive,char,7,7,no,no,1.963133454322815
+language,it,positive,char,8,8,io ,io␣,1.8826833963394165
+language,it,positive,char,9,9,ia,ia,1.8550004959106445
+language,it,positive,char,10,10,tt,tt,1.8294092416763306
+language,it,positive,char,11,11,nti,nti,1.8073760271072388
+language,it,positive,char,12,12,zi,zi,1.7934174537658691
+language,it,positive,char,13,13, di ,␣di␣,1.7895495891571045
+language,it,positive,char,14,14,ri,ri,1.7641693353652954
+language,it,positive,char,15,15,lla ,lla␣,1.7546741962432861
+language,it,negative,char,1,1,s ,s␣,-3.4530365467071533
+language,it,negative,char,2,2,t ,t␣,-2.1411921977996826
+language,it,negative,char,3,3,es ,es␣,-1.5083465576171875
+language,it,negative,char,4,4,y ,y␣,-1.4674067497253418
+language,it,negative,char,5,5,es,es,-1.3023263216018677
+language,it,negative,char,6,6, de ,␣de␣,-1.2898085117340088
+language,it,negative,char,7,7,r ,r␣,-1.2775729894638062
+language,it,negative,char,8,8,en ,en␣,-1.2184697389602661
+language,it,negative,char,9,9,d ,d␣,-1.1698086261749268
+language,it,negative,char,10,10,th,th,-1.152662992477417
+language,it,negative,char,11,11,de ,de␣,-1.1336902379989624
+language,it,negative,char,12,12, k,␣k,-1.1238930225372314
+language,it,negative,char,13,13,ue,ue,-1.119012475013733
+language,it,negative,char,14,14,as,as,-1.0936444997787476
+language,it,negative,char,15,15,as ,as␣,-1.0869195461273193
+language,pt,positive,char,1,1, #,␣#,2.957630157470703
+language,pt,positive,char,2,2,o ,o␣,2.8469178676605225
+language,pt,positive,char,3,3,as,as,2.018209218978882
+language,pt,positive,char,4,4,m ,m␣,1.96359384059906
+language,pt,positive,char,5,5,#Ma,#Ma,1.9423997402191162
+language,pt,positive,char,6,6, #Ma,␣#Ma,1.917914867401123
+language,pt,positive,char,7,7,a ,a␣,1.8159092664718628
+language,pt,positive,char,8,8,#M,#M,1.7936055660247803
+language,pt,positive,char,9,9, o ,␣o␣,1.782575011253357
+language,pt,positive,char,10,10,ão,ão,1.7817248106002808
+language,pt,positive,char,11,11, #M,␣#M,1.770011067390442
+language,pt,positive,char,12,12,Ma,Ma,1.6361140012741089
+language,pt,positive,char,13,13,do ,do␣,1.6308318376541138
+language,pt,positive,char,14,14,hef,hef,1.6282681226730347
+language,pt,positive,char,15,15,do,do,1.6182708740234375
+language,pt,negative,char,1,1,n ,n␣,-2.1914560794830322
+language,pt,negative,char,2,2,t ,t␣,-1.6446107625961304
+language,pt,negative,char,3,3, h,␣h,-1.2890625
+language,pt,negative,char,4,4,y ,y␣,-1.2860685586929321
+language,pt,negative,char,5,5,tt,tt,-1.2099294662475586
+language,pt,negative,char,6,6,ie,ie,-1.1729785203933716
+language,pt,negative,char,7,7, l,␣l,-1.1683968305587769
+language,pt,negative,char,8,8,i ,i␣,-1.1380283832550049
+language,pt,negative,char,9,9,ht,ht,-1.077947735786438
+language,pt,negative,char,10,10,p ,p␣,-1.0060595273971558
+language,pt,negative,char,11,11,ll,ll,-1.0049582719802856
+language,pt,negative,char,12,12,tp,tp,-0.9447312355041504
+language,pt,negative,char,13,13,htt,htt,-0.9406309127807617
+language,pt,negative,char,14,14,http,http,-0.9398598074913025
+language,pt,negative,char,15,15,ttp,ttp,-0.9397751092910767
+sentiment,negative,positive,word,1,1,(,(,2.7898333072662354
+sentiment,negative,positive,word,2,2,: (,:␣(,2.7455971240997314
+sentiment,negative,positive,word,3,4,?,?,2.0442473888397217
+sentiment,negative,positive,word,4,6,D :,D␣:,1.9244569540023804
+sentiment,negative,positive,word,5,7,😔,😔,1.7783913612365723
+sentiment,negative,positive,word,6,8,.,.,1.778389573097229
+sentiment,negative,positive,word,7,9,- (,-␣(,1.729596734046936
+sentiment,negative,positive,word,8,10,não,não,1.7147197723388672
+sentiment,negative,positive,word,9,12,triste,triste,1.6201990842819214
+sentiment,negative,positive,word,10,14,داعش,داعش,1.6033352613449097
+sentiment,negative,positive,word,11,15,السيسي,السيسي,1.561269760131836
+sentiment,negative,positive,word,12,17,- .,-␣.,1.538135290145874
+sentiment,negative,positive,word,13,18,contro,contro,1.5266636610031128
+sentiment,negative,positive,word,14,21,they,they,1.4503597021102905
+sentiment,negative,positive,word,15,22,إيران,إيران,1.4321401119232178
+sentiment,negative,positive,char,1,3, p,␣p,2.0689945220947266
+sentiment,negative,positive,char,2,5,( ,(␣,1.955027461051941
+sentiment,negative,positive,char,3,11, n,␣n,1.6691962480545044
+sentiment,negative,positive,char,4,13,erd,erd,1.6195671558380127
+sentiment,negative,positive,char,5,16, ي,␣ي,1.5424734354019165
+sentiment,negative,positive,char,6,19, d,␣d,1.5090227127075195
+sentiment,negative,positive,char,7,20,ch,ch,1.4827836751937866
+sentiment,negative,positive,char,8,28, N,␣N,1.3699935674667358
+sentiment,negative,positive,char,9,29, s,␣s,1.3651471138000488
+sentiment,negative,positive,char,10,31,chei,chei,1.3572072982788086
+sentiment,negative,positive,char,11,35,ng,ng,1.3224859237670898
+sentiment,negative,positive,char,12,44,ru,ru,1.283263087272644
+sentiment,negative,positive,char,13,46,de,de,1.276319146156311
+sentiment,negative,positive,char,14,47,ses,ses,1.268056035041809
+sentiment,negative,positive,char,15,53,ب ,ب␣,1.240903615951538
+sentiment,negative,negative,word,1,1,. http,.␣http,-2.533033609390259
+sentiment,negative,negative,word,2,2,),),-2.471339464187622
+sentiment,negative,negative,word,3,3,no #,no␣#,-2.0834665298461914
+sentiment,negative,negative,word,4,4,😍,😍,-1.9434878826141357
+sentiment,negative,negative,word,5,5,بيونسيه,بيونسيه,-1.7417293787002563
+sentiment,negative,negative,word,6,6,❤,❤,-1.6573954820632935
+sentiment,negative,negative,word,7,7,amo,amo,-1.5015729665756226
+sentiment,negative,negative,word,8,8,فيدرر,فيدرر,-1.4734461307525635
+sentiment,negative,negative,word,9,9,♥,♥,-1.4482406377792358
+sentiment,negative,negative,word,10,10,buena,buena,-1.4245858192443848
+sentiment,negative,negative,word,11,11,: ),:␣),-1.4239270687103271
+sentiment,negative,negative,word,12,12,xD,xD,-1.3970329761505127
+sentiment,negative,negative,word,13,13,te,te,-1.396186113357544
+sentiment,negative,negative,word,14,15,des,des,-1.3562562465667725
+sentiment,negative,negative,word,15,16,desh,desh,-1.3506685495376587
+sentiment,negative,negative,char,1,14,bue,bue,-1.3570009469985962
+sentiment,negative,negative,char,2,17,D ,D␣,-1.3349498510360718
+sentiment,negative,negative,char,3,19, 2,␣2,-1.31316077709198
+sentiment,negative,negative,char,4,32, B,␣B,-1.1862448453903198
+sentiment,negative,negative,char,5,33, G,␣G,-1.1715030670166016
+sentiment,negative,negative,char,6,36,buen,buen,-1.1392059326171875
+sentiment,negative,negative,char,7,39,art,art,-1.133158564567566
+sentiment,negative,negative,char,8,43,) ,)␣,-1.1176609992980957
+sentiment,negative,negative,char,9,46, li,␣li,-1.0947201251983643
+sentiment,negative,negative,char,10,47,Pr,Pr,-1.0919009447097778
+sentiment,negative,negative,char,11,50,! ,!␣,-1.087387204170227
+sentiment,negative,negative,char,12,53,day,day,-1.071790099143982
+sentiment,negative,negative,char,13,55, A,␣A,-1.0631494522094727
+sentiment,negative,negative,char,14,57, bue,␣bue,-1.049752950668335
+sentiment,negative,negative,char,15,58, buen,␣buen,-1.049752950668335
+sentiment,neutral,positive,word,1,1,. http,.␣http,2.344481945037842
+sentiment,neutral,positive,word,2,2,؟,؟,1.8518643379211426
+sentiment,neutral,positive,word,3,3,http,http,1.8117164373397827
+sentiment,neutral,positive,word,4,4,? #,?␣#,1.6814099550247192
+sentiment,neutral,positive,word,5,5,4,4,1.5309102535247803
+sentiment,neutral,positive,word,6,6,an,an,1.522438645362854
+sentiment,neutral,positive,word,7,7,della,della,1.515002965927124
+sentiment,neutral,positive,word,8,8,🎶,🎶,1.4494414329528809
+sentiment,neutral,positive,word,9,9,?,?,1.449364185333252
+sentiment,neutral,positive,word,10,10,بعض,بعض,1.3752481937408447
+sentiment,neutral,positive,word,11,12,ولا,ولا,1.3354830741882324
+sentiment,neutral,positive,word,12,13,no,no,1.3078887462615967
+sentiment,neutral,positive,word,13,15,alla,alla,1.2938835620880127
+sentiment,neutral,positive,word,14,16,28,28,1.2838536500930786
+sentiment,neutral,positive,word,15,17,rs #,rs␣#,1.2676252126693726
+sentiment,neutral,positive,char,1,11,unt,unt,1.3439438343048096
+sentiment,neutral,positive,char,2,14,ere ,ere␣,1.306989312171936
+sentiment,neutral,positive,char,3,21,re,re,1.2516928911209106
+sentiment,neutral,positive,char,4,23, 1,␣1,1.2379281520843506
+sentiment,neutral,positive,char,5,28,? ,?␣,1.1958454847335815
+sentiment,neutral,positive,char,6,37,Re,Re,1.1444674730300903
+sentiment,neutral,positive,char,7,41, 2,␣2,1.1308813095092773
+sentiment,neutral,positive,char,8,42, Y,␣Y,1.1285407543182373
+sentiment,neutral,positive,char,9,55,ــ,ــ,1.0845191478729248
+sentiment,neutral,positive,char,10,65, re,␣re,1.0556033849716187
+sentiment,neutral,positive,char,11,66,: ,:␣,1.0520555973052979
+sentiment,neutral,positive,char,12,77,ho ,ho␣,1.028419017791748
+sentiment,neutral,positive,char,13,78,ola ,ola␣,1.0256797075271606
+sentiment,neutral,positive,char,14,84, S,␣S,1.0205819606781006
+sentiment,neutral,positive,char,15,85, htt,␣htt,1.0173296928405762
+sentiment,neutral,negative,word,1,1,!,!,-2.191026449203491
+sentiment,neutral,negative,word,2,2,contre,contre,-2.0544755458831787
+sentiment,neutral,negative,word,3,5,Que,Que,-1.775657057762146
+sentiment,neutral,negative,word,4,6,ich,ich,-1.759049415588379
+sentiment,neutral,negative,word,5,7,: -,:␣-,-1.7447566986083984
+sentiment,neutral,negative,word,6,8,❤,❤,-1.7053804397583008
+sentiment,neutral,negative,word,7,9,che,che,-1.619590163230896
+sentiment,neutral,negative,word,8,10,*,*,-1.5974271297454834
+sentiment,neutral,negative,word,9,11,: ),:␣),-1.5695210695266724
+sentiment,neutral,negative,word,10,12,nos,nos,-1.5114613771438599
+sentiment,neutral,negative,word,11,13,user http,user␣http,-1.4403237104415894
+sentiment,neutral,negative,word,12,15,echt,echt,-1.383653163909912
+sentiment,neutral,negative,word,13,16,- -,-␣-,-1.3182404041290283
+sentiment,neutral,negative,word,14,17,الإرهاب,الإرهاب,-1.3083351850509644
+sentiment,neutral,negative,word,15,18,.,.,-1.2841622829437256
+sentiment,neutral,negative,char,1,3, g,␣g,-1.8917584419250488
+sentiment,neutral,negative,char,2,4, :,␣:,-1.8901880979537964
+sentiment,neutral,negative,char,3,14, b,␣b,-1.3894555568695068
+sentiment,neutral,negative,char,4,24,ح ,ح␣,-1.2423783540725708
+sentiment,neutral,negative,char,5,25, w,␣w,-1.2312040328979492
+sentiment,neutral,negative,char,6,26,ch,ch,-1.23109769821167
+sentiment,neutral,negative,char,7,28, أ,␣أ,-1.2192202806472778
+sentiment,neutral,negative,char,8,30, s,␣s,-1.2173247337341309
+sentiment,neutral,negative,char,9,33,ich ,ich␣,-1.1869159936904907
+sentiment,neutral,negative,char,10,37,ris,ris,-1.160094976425171
+sentiment,neutral,negative,char,11,40, sc,␣sc,-1.1387674808502197
+sentiment,neutral,negative,char,12,42,aci,aci,-1.1265922784805298
+sentiment,neutral,negative,char,13,44,ant,ant,-1.121040940284729
+sentiment,neutral,negative,char,14,45, e,␣e,-1.1122535467147827
+sentiment,neutral,negative,char,15,47,es ,es␣,-1.0920873880386353
+sentiment,positive,positive,word,1,1,❤,❤,3.3627753257751465
+sentiment,positive,positive,word,2,2,: ),:␣),2.993447780609131
+sentiment,positive,positive,word,3,3,😍,😍,2.8170289993286133
+sentiment,positive,positive,word,4,4,amo,amo,2.7082722187042236
+sentiment,positive,positive,word,5,5,no #,no␣#,2.561112642288208
+sentiment,positive,positive,word,6,6,),),2.4616520404815674
+sentiment,positive,positive,word,7,8,!,!,2.154345989227295
+sentiment,positive,positive,word,8,9,? ?,?␣?,2.08671498298645
+sentiment,positive,positive,word,9,10,بيونسيه,بيونسيه,2.0042495727539062
+sentiment,positive,positive,word,10,11,P,P,1.9572769403457642
+sentiment,positive,positive,word,11,12,linda,linda,1.9439104795455933
+sentiment,positive,positive,word,12,13,bonito,bonito,1.8345627784729004
+sentiment,positive,positive,word,13,14,*,*,1.7864980697631836
+sentiment,positive,positive,word,14,15,فيدرر,فيدرر,1.769587516784668
+sentiment,positive,positive,word,15,16,: -,:␣-,1.761236548423767
+sentiment,positive,positive,char,1,7, g,␣g,2.3860840797424316
+sentiment,positive,positive,char,2,17,! ,!␣,1.711035132408142
+sentiment,positive,positive,char,3,23,lind,lind,1.578704833984375
+sentiment,positive,positive,char,4,28,oo,oo,1.506362795829773
+sentiment,positive,positive,char,5,30, am,␣am,1.4939781427383423
+sentiment,positive,positive,char,6,32,uen,uen,1.4539532661437988
+sentiment,positive,positive,char,7,34,ce,ce,1.4439624547958374
+sentiment,positive,positive,char,8,36, lind,␣lind,1.436760425567627
+sentiment,positive,positive,char,9,42, A,␣A,1.3858815431594849
+sentiment,positive,positive,char,10,43,D ,D␣,1.3809820413589478
+sentiment,positive,positive,char,11,49,rav,rav,1.3321311473846436
+sentiment,positive,positive,char,12,51,در,در,1.3255375623703003
+sentiment,positive,positive,char,13,52, :,␣:,1.3197561502456665
+sentiment,positive,positive,char,14,54, amo,␣amo,1.306307077407837
+sentiment,positive,positive,char,15,61,os,os,1.270195484161377
+sentiment,positive,negative,word,1,1,?,?,-3.4936134815216064
+sentiment,positive,negative,word,2,2,(,(,-2.84161639213562
+sentiment,positive,negative,word,3,3,no,no,-2.6562106609344482
+sentiment,positive,negative,word,4,4,؟,؟,-2.1984729766845703
+sentiment,positive,negative,word,5,5,on,on,-1.7699953317642212
+sentiment,positive,negative,word,6,7,não,não,-1.7384175062179565
+sentiment,positive,negative,word,7,8,t,t,-1.7228672504425049
+sentiment,positive,negative,word,8,9,اللي,اللي,-1.6177078485488892
+sentiment,positive,negative,word,9,10,q,q,-1.582269310951233
+sentiment,positive,negative,word,10,11,: (,:␣(,-1.5790897607803345
+sentiment,positive,negative,word,11,13,ترامب,ترامب,-1.4977025985717773
+sentiment,positive,negative,word,12,14,ولا,ولا,-1.4323991537094116
+sentiment,positive,negative,word,13,15,6,6,-1.3508610725402832
+sentiment,positive,negative,word,14,16,3rd,3rd,-1.3407070636749268
+sentiment,positive,negative,word,15,17,إسرائيل,إسرائيل,-1.334545373916626
+sentiment,positive,negative,char,1,6, n,␣n,-1.7584161758422852
+sentiment,positive,negative,char,2,12, no ,␣no␣,-1.5272279977798462
+sentiment,positive,negative,char,3,18,de,de,-1.3187512159347534
+sentiment,positive,negative,char,4,20, N,␣N,-1.3004511594772339
+sentiment,positive,negative,char,5,25,rr,rr,-1.2388842105865479
+sentiment,positive,negative,char,6,28,ن ,ن␣,-1.191846489906311
+sentiment,positive,negative,char,7,30, d,␣d,-1.1484190225601196
+sentiment,positive,negative,char,8,31, 3,␣3,-1.1447685956954956
+sentiment,positive,negative,char,9,33,( ,(␣,-1.1206817626953125
+sentiment,positive,negative,char,10,34,س ,س␣,-1.1145546436309814
+sentiment,positive,negative,char,11,36, ي,␣ي,-1.0959943532943726
+sentiment,positive,negative,char,12,41,rd,rd,-1.082078218460083
+sentiment,positive,negative,char,13,47,ed,ed,-1.071799635887146
+sentiment,positive,negative,char,14,51,ين,ين,-1.0550940036773682
+sentiment,positive,negative,char,15,53,poi,poi,-1.0481963157653809

@@ -1,0 +1,15 @@
+source_id,language,sentiment,removal_reason,language_pred,sentiment_pred,accepted
+fr:test:98,fr,positive,group_other_split,fr,positive,True
+fr:test:227,fr,positive,group_other_split,fr,positive,True
+fr:test:284,fr,positive,group_other_split,fr,negative,True
+fr:test:297,fr,negative,group_other_split,fr,negative,True
+fr:test:326,fr,positive,exact_label_conflict,fr,negative,True
+fr:test:372,fr,negative,duplicate_exact,fr,negative,True
+fr:test:418,fr,neutral,duplicate_exact,fr,neutral,True
+hi:test:25,hi,neutral,no_letters,pt,positive,False
+hi:test:109,hi,neutral,no_letters,hi,neutral,False
+hi:test:145,hi,neutral,no_letters,hi,negative,False
+hi:test:497,hi,positive,group_other_split,en,neutral,True
+hi:test:708,hi,negative,group_other_split,hi,positive,True
+hi:test:790,hi,neutral,no_letters,hi,neutral,False
+pt:test:675,pt,negative,group_other_split,pt,negative,True

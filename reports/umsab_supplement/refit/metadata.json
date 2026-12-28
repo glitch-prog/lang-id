@@ -1,0 +1,19 @@
+{
+  "step": "refit",
+  "model_id": "umsab-527ed0da483fedb3",
+  "versions": {
+    "python": "3.12.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "training_python": "3.15.2",
+  "validation_matches_per_task": 2589,
+  "artifact_sha256": {
+    "changes.csv": "b06c85ed264d3da4c196431f85b364c020d63ed5cc1cb9c82653ee1cd5d5aae1",
+    "validation.csv": "f47e0adb30f650a054f368cd37058d3b278b1144727ea0729ab925e69b948ebb",
+    "weights.csv": "b24af140ceec9ed7d2efba994a8d8b927d4736b4cd963c89b074870a463e92ad"
+  }
+}

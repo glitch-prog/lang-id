@@ -1,0 +1,19 @@
+{
+  "step": "validation",
+  "model_id": "umsab-527ed0da483fedb3",
+  "versions": {
+    "python": "3.12.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "training_python": "3.15.2",
+  "validation_matches_per_task": 2589,
+  "artifact_sha256": {
+    "changes.csv": "3d8b2d24e407cab230390ec196b5d2a319cb6776fe7e339e5958ad2689be92b2",
+    "validation.csv": "9103fe7a5d51c2caf1a4284f29786cface9d7474a54032c0f49926dbfcde481b",
+    "weights.csv": "b24af140ceec9ed7d2efba994a8d8b927d4736b4cd963c89b074870a463e92ad"
+  }
+}
